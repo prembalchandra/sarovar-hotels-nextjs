@@ -1,0 +1,1070 @@
+.blogs-section {
+    width: 100%;
+    padding: 60px 0px;
+    background: rgb(250, 250, 245);
+}
+
+.blogs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px 22px;
+}
+
+.blog-card {
+    width: 100%;
+    background: rgb(255, 255, 255);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.08) 0px 5px 18px;
+    transition: 0.3s;
+    flex-direction: column;
+    border: 1px solid rgb(195, 188, 188);
+    cursor: pointer;
+    position: relative;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 10px 25px;
+}
+
+.blog-card-img {
+    width: 100%;
+    height: 255px;
+    overflow: hidden;
+}
+
+.blog-card-img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.blog-card:hover .blog-card-img img {
+    transform: scale(1.05);
+}
+
+.blog-card-body {
+    padding: 13px 14px 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0%;
+}
+
+.blog-name {
+    line-height: 126%;
+    letter-spacing: 0px;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0px 0px 7px;
+    color: rgb(31, 42, 68);
+}
+
+.blog-sub {
+    letter-spacing: -0.2px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    color: var(--muted);
+    font-size: 15px;
+    margin: 0px 0px 14px;
+    font-weight: 500;
+    line-height: 173%;
+}
+
+.blog-actions {
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+.blog-pagination {
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.pagination-numbers {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.pagination-btn, .pagination-number {
+    width: 40px;
+    height: 40px;
+    padding: 0px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgb(213, 213, 213);
+    background: rgb(255, 255, 255);
+    color: rgb(51, 51, 51);
+    border-radius: 2px;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pagination-btn:hover, .pagination-number:hover {
+    background: rgb(201, 56, 41);
+    border-color: rgb(201, 56, 41);
+    color: rgb(255, 255, 255);
+}
+
+.pagination-number.active {
+    background: rgb(13, 43, 69);
+    border-color: rgb(13, 43, 69);
+    color: rgb(255, 255, 255);
+}
+
+.pagination-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.pagination-btn:disabled:hover {
+    background: rgb(255, 255, 255);
+    border-color: rgb(213, 213, 213);
+    color: rgb(51, 51, 51);
+}
+
+@media (max-width: 991px) {
+    .blogs-section {
+        padding: 45px 0px;
+    }
+
+    .blogs-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+}
+
+@media (max-width: 767px) {
+    .blogs-section {
+        padding: 35px 0px;
+    }
+
+    .blogs-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .blog-pagination {
+        margin-top: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .pagination-btn, .pagination-number {
+        width: 28px;
+        height: 28px;
+        font-size: 10px;
+    }
+}
+
+.fqa-section-area {
+    background-image: url("../images/questions-bannetr.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px 0px;
+}
+
+.faq-section {
+    width: 100%;
+    background: rgb(250, 249, 245);
+    padding: 60px 0px;
+}
+
+.faq-tabs-wrapper {
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.faq-tabs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.faq-tab {
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+    position: relative;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    white-space: nowrap;
+    height: 43px;
+    text-align: center;
+    border: 1px solid rgb(215, 215, 211);
+    display: flex;
+    justify-content: center;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 50px;
+    font-size: 13px;
+    font-family: "Noto Sans";
+    transition: background 0.3s, color 0.3s, transform 0.3s, box-shadow 0.3s;
+    background-color: rgb(255, 255, 255);
+}
+
+.faq-tab:hover {
+    transform: translateY(-1px);
+    box-shadow: rgba(0, 0, 0, 0.08) 0px 3px 10px;
+    background: rgb(206, 59, 43);
+    border-color: rgb(193, 68, 45);
+    color: rgb(255, 255, 255);
+}
+
+.faq-tab.active {
+    color: rgb(255, 255, 255);
+    padding: 8px 20px;
+    box-shadow: rgba(216, 35, 42, 0.3) 0px 4px 12px;
+    background: var(--color-primary);
+}
+
+.faq-content {
+    display: none;
+    width: 100%;
+}
+
+.faq-content.active {
+    display: block;
+}
+
+.faq-title {
+    margin: 30px 0px;
+    text-align: center;
+}
+
+.faq-list {
+    width: 100%;
+    max-width: 900px;
+    margin: 0px auto;
+}
+
+.faq-item {
+    width: 100%;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(185, 176, 176);
+    border-radius: 5px;
+    margin-bottom: 8px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.043) 0px 2px 8px;
+    transition: box-shadow 0.3s, border-color 0.3s;
+    padding: 4px 5px;
+}
+
+.faq-item:hover {
+    border-color: rgb(228, 228, 228);
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 4px 12px;
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px;
+    background: transparent;
+    border: 0px;
+    outline: none;
+    cursor: pointer;
+    text-align: left;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-size: 20px;
+    font-weight: 400;
+    color: rgb(31, 42, 68);
+    font-family: math;
+}
+
+.faq-question span:first-child {
+    flex: 1 1 0%;
+}
+
+.faq-icon {
+    width: 26px;
+    height: 21px;
+    flex: 0 0 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(56, 64, 74);
+    font-size: 26px;
+    font-weight: 400;
+    transition: transform 0.3s;
+}
+
+.faq-answer {
+    max-height: 0px;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.35s, opacity 0.25s;
+}
+
+.faq-answer p {
+    padding: 0px 35px 12px 10px;
+    line-height: 1.7;
+    font-size: 15px;
+    color: rgb(45, 62, 80);
+    margin: 0px 0px 14px;
+    font-weight: 500;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+}
+
+.faq-item.active .faq-answer {
+    max-height: 250px;
+    opacity: 1;
+}
+
+@media (max-width: 991px) {
+    .faq-section {
+        padding: 20px 20px 50px;
+    }
+
+    .faq-tabs {
+        justify-content: flex-start;
+        overflow: auto hidden;
+        padding: 4px 2px 8px;
+        scrollbar-width: none;
+    }
+
+    .faq-tabs::-webkit-scrollbar {
+        display: none;
+    }
+
+    .faq-icon {
+    }
+}
+
+@media (max-width: 767px) {
+    .faq-section {
+        padding: 18px 12px 40px;
+    }
+
+    .faq-tabs-wrapper {
+        margin-bottom: 20px;
+    }
+
+    .faq-tabs {
+        justify-content: flex-start;
+        gap: 7px;
+        margin-right: -12px;
+        padding-right: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .faq-section {
+        padding: 15px 10px 35px;
+    }
+}
+
+.media-category-name {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 19px;
+    background: rgb(22, 38, 51);
+    color: rgb(255, 255, 255);
+    border-radius: 20px;
+    font-size: 13px;
+    line-height: 1;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.media-update-date {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: rgb(119, 119, 119);
+    padding: 8px 0px;
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+.blog-actions-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.press-release-section {
+    width: 100%;
+}
+
+.press-release-conter {
+    text-align: center;
+    padding-bottom: 34px;
+}
+
+.press-release-container {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    padding: 26px;
+    border-radius: 26px;
+    border: 1px solid rgb(240, 233, 222);
+    box-shadow: rgba(0, 0, 0, 0.08) 6px 6px 54px 0px;
+}
+
+.press-release-card {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 24px;
+}
+
+.press-release-image {
+    border: 1px solid rgb(240, 233, 222);
+    border-radius: 20px;
+    height: 340px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.press-release-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transform: scale(1);
+    transition: transform 1s cubic-bezier(0.25, 0.1, 0.25, 1);
+    will-change: transform;
+}
+
+.press-release-container:hover .press-release-image img {
+    transform: scale(1.05);
+}
+
+.press-release-content {
+    flex: 1 1 0%;
+    min-width: 0px;
+}
+
+.press-release-date {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgb(95, 95, 95);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 14px;
+    margin: 15px 0px;
+}
+
+.press-release-date i {
+    font-size: 20px;
+}
+
+@media (max-width: 991px) {
+    .press-release-card {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .press-release-card {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .press-release-image {
+        width: 100%;
+        height: 220px;
+        flex: 0 0 auto;
+        border-radius: 12px;
+    }
+
+    .press-release-content {
+        width: 100%;
+    }
+}
+
+.media-resources-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0px, 1fr));
+    gap: 18px;
+    margin-top: 8px;
+}
+.choose-sarovar-grid{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0px, 1fr));
+    gap: 18px;
+    margin-top: 8px;   
+}
+.family-holidays-grid{
+     width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0px, 1fr));
+    gap: 18px;
+    margin-top: 8px; 
+}
+.media-resource-card {
+    min-height: 212px;
+    padding: 30px 18px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(238, 234, 229);
+    border-radius: 14px;
+    box-shadow: rgba(0, 0, 0, 0.055) 0px 8px 25px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.media-resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 15px 35px;
+}
+
+.media-resource-icon {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgb(250, 250, 245);
+    margin: 0px auto;
+    border: 1.27px solid #F25E0766;
+}
+
+.media-resource-icon-brand {
+    border: 1px solid rgb(243, 178, 143);
+}
+
+.media-resource-icon-hotel {
+    border: 1px solid rgb(183, 217, 215);
+}
+
+.media-resource-icon-executive {
+    border: 1px solid rgb(240, 183, 192);
+}
+
+.media-resource-icon-factsheet {
+    border: 1px solid rgb(239, 209, 126);
+}
+
+.media-resource-icon img {
+    width: 31px;
+    height: 31px;
+    object-fit: contain;
+    display: block;
+}
+
+.media-resource-content {
+    width: 100%;
+    margin-top: 10px;
+}
+
+@media (max-width: 991px) {
+    .media-resources-section {
+        padding: 45px 0px;
+    }
+
+     .choose-sarovar-grid{
+           grid-template-columns: repeat(3, minmax(0px, 1fr));
+        gap: 18px;
+    }
+
+    .media-resources-grid {
+        grid-template-columns: repeat(2, minmax(0px, 1fr));
+        gap: 18px;
+    }
+
+    .media-resource-card {
+        min-height: 220px;
+    }
+
+    .media-resources-title {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 767px) {
+    .media-resources-section {
+        padding: 40px 0px;
+    }
+
+    .media-resources-section .srcn-container {
+        padding: 0px 15px;
+    }
+
+    .media-resources-heading {
+        margin-bottom: 22px;
+    }
+
+    .media-resources-eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.8px;
+    }
+
+    .media-resources-title {
+        font-size: 25px;
+        line-height: 1.35;
+    }
+
+    .choose-sarovar-grid{
+          grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .media-resources-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .media-resource-card {
+        width: 100%;
+        min-height: 230px;
+        padding: 28px 20px 25px;
+    }
+
+    .media-resource-icon {
+        width: 62px;
+        height: 62px;
+        flex-basis: 62px;
+    }
+
+    .media-resource-icon img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .media-resource-button i {
+        font-size: 8px;
+    }
+}
+
+.media-resources-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.media-resources-slider .swiper-wrapper {
+    display: flex;
+}
+
+.media-resources-slider .swiper-slide {
+    height: auto;
+    box-sizing: border-box;
+}
+
+.media-resource-card {
+    height: 100%;
+}
+
+.purpose-counter-grid1 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.purpose-counter-card {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+@media (max-width: 991px) {
+    .purpose-counter-grid1 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 575px) {
+    .purpose-counter-grid1 {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}
+
+
+
+/* =========================================================
+   HOTEL SECTION
+========================================================= */
+
+.hotel-sec-section {
+  position: relative;
+  width: 100%;
+  padding: 75px 0 70px;
+  background: #f7f7f3;
+  overflow: hidden;
+}
+
+.hotel-sec-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.hotel-sec-heading {
+  width: 100%;
+  margin-bottom: 38px;
+  text-align: center;
+}
+
+.hotel-sec-eyebrow {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #77776f;
+
+  font-size: 11px;
+  line-height: 1.2;
+
+  font-weight: 600;
+
+  letter-spacing: 1.8px;
+
+  text-transform: uppercase;
+}
+
+.hotel-sec-title {
+  margin: 0;
+
+  color: #263d55;
+
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.1;
+
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   SLIDER AREA
+========================================================= */
+
+.hotel-sec-slider-area {
+  position: relative;
+
+  width: 100%;
+
+  padding: 0 25px;
+}
+
+.hotel-sec-swiper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hotel-sec-swiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.hotel-sec-swiper .swiper-slide {
+  height: auto;
+
+  display: flex;
+}
+
+
+/* =========================================================
+   HOTEL CARD
+========================================================= */
+
+.hotel-sec-card {
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border-radius: 9px;
+
+  box-shadow:
+    0 5px 18px rgba(0, 0, 0, 0.07);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.hotel-sec-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.11);
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.hotel-sec-card-image {
+  position: relative;
+
+  width: 100%;
+  height: 155px;
+
+  overflow: hidden;
+
+  background: #eeeeee;
+}
+
+.hotel-sec-card-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.6s ease;
+}
+
+.hotel-sec-card:hover
+.hotel-sec-card-image img {
+  transform: scale(1.05);
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.hotel-sec-card-content {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 190px;
+
+  padding: 13px 12px 14px;
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.hotel-sec-card-title {
+  margin: 0 0 5px;
+
+  color: #222222;
+
+  font-size: 13px;
+  line-height: 1.25;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   LOCATION
+========================================================= */
+
+.hotel-sec-card-location {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  margin-bottom: 8px;
+
+  color: #555555;
+
+  font-size: 9px;
+  line-height: 1.3;
+}
+
+.hotel-sec-card-location .fa-map-marker {
+  display: inline-block;
+
+  color: #555555;
+
+  font-size: 11px;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.hotel-sec-card-description {
+  margin: 0 0 10px;
+
+  color: #666666;
+
+  font-size: 9px;
+  line-height: 1.55;
+
+  font-weight: 400;
+
+  display: -webkit-box;
+
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   TAGS
+========================================================= */
+
+.hotel-sec-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 5px;
+
+  margin-bottom: 13px;
+}
+
+.hotel-sec-card-tag {
+  display: inline-flex;
+  align-items: center;
+
+  min-height: 19px;
+
+  padding: 4px 7px;
+
+  border-radius: 20px;
+
+  background: #f3f3ed;
+
+  color: #555c54;
+
+  font-size: 7px;
+  line-height: 1;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   VIEW HOTEL BUTTON
+========================================================= */
+
+.hotel-sec-card-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  align-self: flex-start;
+
+  gap: 5px;
+
+  min-width: 76px;
+  min-height: 25px;
+
+  padding: 6px 11px;
+
+  border-radius: 30px;
+
+  background: #c9362b;
+
+  color: #ffffff;
+
+  font-size: 7px;
+  line-height: 1;
+
+  font-weight: 600;
+
+  letter-spacing: 0.4px;
+
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.hotel-sec-card-button:hover {
+  background: #a92720;
+
+  color: #ffffff;
+
+  transform: translateY(-2px);
+}
+
+.hotel-sec-card-button .fa-external-link {
+  font-size: 8px;
+
+  line-height: 1;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.hotel-sec-nav {
+  position: absolute;
+
+  top: 50%;
+  z-index: 20;
+
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: 1px solid #ddddda;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  color: #333333;
+
+  cursor: pointer;
+
+  transform: translateY(-50%);
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.08);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+

@@ -1,0 +1,3128 @@
+.wedding-section-hero {
+    position: relative;
+    width: 100%;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../images/wedding-banner-img.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    overflow: hidden;
+}
+section.sarover-area {
+    padding: 50px 0;
+    background-color: #fff;
+}
+.wedding-section-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0px;
+    background: rgba(18, 31, 50, 0.72);
+    z-index: 1;
+}
+
+.wedding-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1100px;
+    padding: 40px 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.wedding-stats-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+}
+
+.wedding-stat-item {
+    position: relative;
+    min-height: 55px;
+    padding: 0px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    gap: 2px;
+}
+
+.wedding-stat-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0px;
+    width: 1px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-50%);
+}
+
+.wedding-stat-item strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 28px;
+    line-height: 1.1;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+}
+
+.wedding-stat-item span {
+    display: block;
+    font-size: 14px;
+    line-height: 1.3;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 991px) {
+    .wedding-hero-content {
+        padding: 30px 20px;
+    }
+
+    .wedding-stats-container {
+        padding: 17px 15px;
+    }
+
+    .wedding-stat-item {
+        padding: 0px 10px;
+    }
+
+    .wedding-stat-item strong {
+        font-size: 18px;
+    }
+
+    .wedding-stat-item span {
+        font-size: 8px;
+    }
+}
+
+@media (max-width: 767px) {
+    .wedding-hero {
+        min-height: 430px;
+        background-position: center center;
+    }
+
+    .wedding-hero-content {
+        padding: 25px 15px;
+    }
+
+    .wedding-stats-container {
+        padding: 15px 8px;
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 18px;
+    }
+
+    .wedding-stat-item {
+        min-height: 48px;
+        padding: 5px 8px;
+    }
+
+    .wedding-stat-item strong {
+        font-size: 22px;
+    }
+
+    .wedding-stat-item span {
+        font-size: 8px;
+    }
+
+    .wedding-stat-item:nth-child(2)::after {
+        display: none;
+    }
+
+    .wedding-stat-item:nth-child(1)::after, .wedding-stat-item:nth-child(3)::after {
+        height: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .wedding-hero {
+        min-height: 390px;
+    }
+
+    .wedding-hero-content {
+        padding: 20px 12px;
+    }
+
+    .wedding-stats-container {
+        padding: 13px 5px;
+    }
+
+    .wedding-stat-item {
+        min-height: 45px;
+    }
+
+    .wedding-stat-item strong {
+        font-size: 15px;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* =========================================
+           POPUP OVERLAY
+        ========================================= */
+
+.wedding-popup-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    background: rgba(0, 0, 0, .45);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+}
+
+.wedding-popup-overlay.active {
+    display: flex;
+}
+
+.wedding-popup {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    min-height: 440px;
+    display: grid;
+    grid-template-columns: 42% 58%;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .25);
+    animation: weddingPopupShow .35s ease;
+}
+
+
+@keyframes weddingPopupShow {
+
+    from {
+        opacity: 0;
+        transform: scale(.94) translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+
+}
+
+
+/* =========================================
+           CLOSE BUTTON
+        ========================================= */
+
+.wedding-popup-close {
+    position: absolute;
+    top: 7px;
+    right: 9px;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    padding: 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: #555555;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+.wedding-popup-close:hover {
+    color: #c7382b;
+    transform: rotate(90deg);
+}
+
+
+/* =========================================
+           LEFT IMAGE
+        ========================================= */
+
+.wedding-popup-image {
+    width: 100%;
+    height: 100%;
+    min-height: 370px;
+    padding: 5px 0 5px 0;
+}
+
+.wedding-popup-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+
+.wedding-popup-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    padding: 28px 26px 25px;
+    background: #ffffff;
+}
+
+
+/* =========================================
+           HEADING
+        ========================================= */
+
+.wedding-popup-heading {
+    width: 100%;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.wedding-popup-heading span {
+    display: block;
+    margin-bottom: 5px;
+    color: #777777;
+    font-size: 7px;
+    font-weight: 600;
+    letter-spacing: 2.2px;
+    line-height: 1;
+}
+
+.wedding-popup-heading h2 {
+    margin: 0;
+    color: #29394d;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.02;
+    letter-spacing: -.5px;
+}
+
+.wedding-popup-heading p {
+    margin: 8px 0 0;
+    color: #566273;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.wedding-proposal-form {
+    width: 100%;
+}
+
+.wedding-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+}
+
+.wedding-form-group {
+    position: relative;
+    width: 100%;
+}
+
+
+
+.wedding-form-group input,
+.wedding-form-group select,
+.wedding-form-group textarea {
+
+    width: 100%;
+    border: 1px solid #e2e2e2;
+    border-radius: 4px;
+    outline: none;
+    background: #ffffff;
+    color: #333333;
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.wedding-form-group input,
+.wedding-form-group select {
+    height: 32px;
+    padding: 0 10px;
+    font-size: 8px;
+}
+
+
+.wedding-form-group input::placeholder,
+.wedding-form-group textarea::placeholder {
+    color: #555555;
+    opacity: 1;
+}
+
+
+.wedding-form-group input:focus,
+.wedding-form-group select:focus,
+.wedding-form-group textarea:focus {
+    border-color: #c7382b;
+    box-shadow: 0 0 0 2px rgba(199, 56, 43, .06);
+}
+
+
+.wedding-date-field input {
+    color: #555555;
+}
+
+.wedding-date-field input::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+
+    opacity: .65;
+}
+.wedding-select-field select {
+    appearance: none;
+   -webkit-appearance: none;
+    cursor: pointer;
+    padding-right: 28px;
+}
+
+.wedding-select-field::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 11px;
+    width: 6px;
+    height: 6px;
+    border-right: 1px solid #333333;
+    border-bottom: 1px solid #333333;
+    transform: translateY(-70%) rotate(45deg);
+    pointer-events: none;
+}
+
+.wedding-textarea {
+    margin-top: 7px;
+}
+
+.wedding-form-group textarea {
+    display: block;
+    height: 49px;
+    padding: 10px;
+    resize: none;
+    font-size: 8px;
+}
+
+.wedding-submit-area {
+    display: flex;
+    justify-content: center;
+    margin-top: 13px;
+}
+
+.wedding-submit-area button {
+    width: 138px;
+    height: 28px;
+    border: 0;
+    border-radius: 30px;
+    outline: none;
+    background: #c7382b;
+    color: #ffffff;
+    font-size: 7px;
+    font-weight: 600;
+    letter-spacing: .4px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.wedding-submit-area button:hover {
+    background: #a92f25;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(199, 56, 43, .22);
+}
+
+@media (max-width: 700px) {
+    .wedding-popup {
+        max-width: 520px;
+        grid-template-columns: 1fr;
+        max-height: 92vh;
+        overflow-y: auto;
+    }
+
+
+    .wedding-popup-image {
+        width: 100%;
+        height: 230px;
+        min-height: 230px;
+        padding: 4px;
+    }
+
+
+    .wedding-popup-image img {
+        border-radius: 11px;
+    }
+
+
+    .wedding-popup-content {
+        padding: 25px 22px 28px;
+    }
+
+
+    .wedding-popup-heading h2 {
+        font-size: 23px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .wedding-popup-overlay {
+
+        padding: 10px;
+    }
+
+
+    .wedding-popup {
+
+        width: 100%;
+
+        max-height: 94vh;
+
+        border-width: 2px;
+
+        border-radius: 12px;
+    }
+
+
+    .wedding-popup-image {
+
+        height: 190px;
+
+        min-height: 190px;
+    }
+
+
+    .wedding-popup-content {
+
+        padding: 22px 15px 22px;
+    }
+
+
+    .wedding-popup-heading {
+
+        margin-bottom: 15px;
+    }
+
+
+    .wedding-popup-heading span {
+
+        font-size: 6px;
+
+        letter-spacing: 1.8px;
+    }
+
+
+    .wedding-popup-heading h2 {
+
+        font-size: 21px;
+
+        line-height: 1.05;
+    }
+
+
+    .wedding-popup-heading p {
+
+        font-size: 10px;
+    }
+
+
+    .wedding-form-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 7px;
+    }
+
+
+    .wedding-form-group input,
+    .wedding-form-group select {
+
+        height: 36px;
+
+        font-size: 10px;
+    }
+
+
+    .wedding-form-group textarea {
+
+        height: 70px;
+
+        font-size: 10px;
+    }
+
+
+    .wedding-submit-area {
+
+        margin-top: 15px;
+    }
+
+
+    .wedding-submit-area button {
+
+        width: 145px;
+
+        height: 32px;
+
+        font-size: 8px;
+    }
+
+}
+
+
+/* =========================================
+           SMALL MOBILE
+        ========================================= */
+
+@media (max-width: 360px) {
+
+    .wedding-popup-image {
+
+        height: 165px;
+
+        min-height: 165px;
+    }
+
+
+    .wedding-popup-heading h2 {
+
+        font-size: 19px;
+    }
+
+
+    .wedding-popup-content {
+
+        padding: 18px 12px 20px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+.wedding-area {
+    position: relative;
+    padding: 50px 0px;
+    overflow: hidden;
+    background-color: rgba(251, 250, 248, 0.27);
+}
+
+.wedding-slider {
+    position: relative;
+}
+
+.wedding-grid {
+    padding: 10px 4px 26px;
+}
+
+.card-content-btn {
+    margin-top: 20px;
+}
+
+.wedding-card {
+    list-style: none;
+}
+
+.wedding-card-link {
+    display: block;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 5 / 3.4;
+    text-decoration: none;
+    transition: transform 0.4s, box-shadow 0.4s;
+    outline-offset: 4px;
+}
+
+.wedding-card-link:hover, .wedding-card-link:focus-visible {
+    transform: translateY(-6px);
+}
+
+.wedding-card-image {
+    position: absolute;
+    inset: 0px;
+}
+
+.wedding-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s;
+}
+
+.wedding-card-link:hover .wedding-card-image img {
+    transform: scale(1.06);
+}
+
+.wedding-card-overlay {
+    position: absolute;
+    inset: 0px;
+    background: linear-gradient(to top, rgba(11, 16, 30, 0.86) 0%, rgba(11, 16, 30, 0.55) 38%, rgba(11, 16, 30, 0.12) 62%);
+}
+
+.wedding-card-content {
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    padding: 22px 24px;
+}
+
+.wedding-card-title {
+    color: rgb(255, 255, 255);
+    font-size: clamp(18px, 1.5vw, 22px);
+    font-weight: 600;
+    margin: 0px;
+    letter-spacing: 0.01em;
+    text-shadow: rgba(0, 0, 0, 0.3) 0px 1px 8px;
+}
+
+.wedding-nav {
+    position: absolute;
+    top: calc(50% - 8px);
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgb(236, 231, 221);
+    border-radius: 50%;
+    background: rgb(255, 255, 255);
+    color: rgb(34, 49, 79);
+    cursor: pointer;
+    box-shadow: rgba(20, 28, 48, 0.5) 0px 10px 24px -12px;
+    transition: background 0.25s, color 0.25s, opacity 0.25s, box-shadow 0.25s;
+}
+
+.wedding-nav svg {
+    width: 18px;
+    height: 18px;
+}
+
+.wedding-nav-prev {
+    left: -16px;
+}
+
+.wedding-nav-next {
+    right: -16px;
+}
+
+.wedding-nav.swiper-button-disabled {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.sarovar-hotels-btn:focus-visible {
+    outline: rgb(34, 49, 79) solid 2px;
+    outline-offset: 3px;
+}
+
+@media (max-width: 1024px) {
+    .wedding-nav-prev {
+        left: 6px;
+    }
+
+    .wedding-nav-next {
+        right: 6px;
+    }
+}
+
+@media (max-width: 640px) {
+    .wedding-area {
+        padding: 56px 0px 18px;
+    }
+
+    .wedding-head {
+        margin-bottom: 32px;
+    }
+
+    .wedding-card-link {
+        aspect-ratio: 4 / 3.6;
+    }
+
+    .wedding-nav {
+        width: 40px;
+        height: 40px;
+    }
+
+    .wedding-nav-prev {
+        left: 2px;
+    }
+
+    .wedding-nav-next {
+        right: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wedding-card-link, .wedding-card-image img, .sarovar-hotels-btn, .wedding-nav {
+        transition: none;
+    }
+}
+
+.meetings-area {
+    position: relative;
+    padding: 80px 0px;
+    overflow: hidden;
+    background-color: rgb(247, 245, 240);
+    background-image: url("/asstes/images/banner-full-img.png");
+    background-repeat: repeat-x;
+    background-position: center bottom;
+    background-size: 480px 140px;
+}
+
+.meetings-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: flex-start;
+}
+
+.meetings-left {    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.meetings-eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: rgb(154, 162, 175);
+    margin: 0px 0px 16px;
+}
+
+.meetings-title {
+    font-size: clamp(28px, 3.4vw, 42px);
+    line-height: 1.18;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 0px 0px 20px;
+}
+
+.meetings-desc {
+    font-size: clamp(14px, 1.2vw, 16px);
+    line-height: 1.7;
+    color: rgb(90, 101, 121);
+    margin: 0px;
+    max-width: 480px;
+}
+
+.meetings-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.meetings-card {
+    background: rgb(255, 255, 255);
+    border-radius: 16px;
+    padding: 22px 12px 20px;
+    text-align: center;
+    box-shadow: rgba(20, 28, 48, 0.4) 0px 12px 28px -18px;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.meetings-card:hover {
+    transform: translateY(-4px);
+    box-shadow: rgba(20, 28, 48, 0.5) 0px 20px 40px -20px;
+}
+
+.meetings-card-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0px auto 10px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #FAFAF5;
+    color: rgb(193, 154, 62);
+    border: 1.06px solid #F25E0766;
+}
+
+.meetings-card:first-child .meetings-card-icon {
+    border-color: green;
+}
+
+.meetings-card-icon img {
+    width: 36px;
+    height: 36px;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.meetings-card-label {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: rgb(34, 49, 79);
+    margin: 0px;
+}
+
+.meetings-right {
+    display: flex;
+    border-radius: 30px;
+    height: 465px;
+    overflow: hidden;
+    background-color: #D9D9D9;
+
+}
+
+.meetings-image {
+    width: 100%;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.meetings-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 992px) {
+    .meetings-area {
+        padding: 60px 0px;
+    }
+
+    .meetings-wrap {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .meetings-right {
+        order: -1;
+    }
+
+    .meetings-image img {
+        min-height: 340px;
+    }
+
+    .meetings-desc {
+        max-width: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .meetings-area {
+        padding: 48px 0px;
+    }
+
+    .meetings-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+        margin-top: 28px;
+    }
+
+    .meetings-image img {
+        min-height: 260px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .meetings-card {
+        transition: none;
+    }
+}
+
+.wour-Wedding {
+    padding: 52px 0px 0px;
+    background-color: rgb(250, 250, 245);
+}
+
+.wedding-beneeits-area {
+    position: relative;
+    padding: 52px 0px 200px;
+    background-color: rgb(250, 250, 245);
+}
+
+.wedding-beneeits-banner {
+    background: radial-gradient(41% 41% at 41% 41%, rgba(37, 33, 47, 0) 24.52%, rgba(15, 33, 59, 0.34) 100%) center center / cover no-repeat, linear-gradient(rgba(0, 0, 0, 0.77), rgba(0, 0, 0, 0.76)), url("/asstes/images/wedding-benefits-bg.png");
+    border-radius: 20px;
+    padding: 40px 14px 0px 12px;
+    height: 435px;
+}
+
+.wedding-beneeits-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0px auto 46px;
+}
+
+.wedding-beneeits-eyebrow {
+    color: rgb(185, 188, 224);
+    margin-bottom: 14px;
+}
+
+.wedding-beneeits-heading h2 {
+    color: rgb(255, 255, 255);
+}
+
+.wedding-beneeits-card {
+    background: rgb(255, 255, 255);
+    border-radius: 16px;
+    padding: 38px 28px 21px;
+    text-align: center;
+    height: 100%;
+    transition: transform 0.25s, box-shadow 0.25s;
+    border: 1px solid rgb(240, 233, 222);
+}
+
+.wedding-beneeits-card:hover {
+    transform: translateY(-6px);
+}
+
+.wedding-beneeits-logo {
+    width: 66px;
+    height: 66px;
+    margin: 0px auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgb(250, 250, 245);
+    border: 1.37px solid rgba(242, 94, 7, 0.4);
+}
+
+.wedding-beneeits-logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.wedding-beneeits-content-area h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(30, 35, 64);
+    font-family: "Noto Sans", sans-serif;
+    line-height: 160%;
+    letter-spacing: 0px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.wedding-beneeits-content-area p {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+    color: rgb(91, 96, 121);
+    font-family: "Noto Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 160%;
+    letter-spacing: -0.2px;
+    text-align: center;
+    display: -webkit-box !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.wedding-beneeits-slider {
+    padding: 8px 4px 6px;
+}
+
+.wedding-beneeits-slider .swiper-slide {
+    height: auto;
+}
+
+.wedding-beneeits-slider .swiper-pagination {
+    position: static;
+    margin-top: 24px;
+}
+
+.wedding-beneeits-slider .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background: rgb(154, 160, 201);
+    opacity: 0.8;
+    transition: width 0.25s, background 0.25s, opacity 0.25s;
+}
+
+.wedding-beneeits-slider .swiper-pagination-bullet-active {
+    width: 24px;
+    border-radius: 6px;
+    opacity: 1;
+    background: rgb(255, 255, 255);
+}
+
+@media (min-width: 768px) {
+    .wedding-beneeits-slider .swiper-pagination {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wedding-beneeits-card {
+        transition: none;
+    }
+}
+
+.dest-head {
+    text-align: center;
+    margin: 0px auto 34px;
+}
+
+.dest-slider-wrap {
+    position: relative;
+}
+
+.dnav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 4;
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgb(231, 231, 236);
+    border-radius: 50%;
+    background: rgb(255, 255, 255);
+    color: rgb(90, 101, 121);
+    cursor: pointer;
+    box-shadow: rgba(20, 28, 48, 0.4) 0px 8px 20px -10px;
+    transition: background 0.2s, color 0.2s, opacity 0.2s;
+}
+
+.dnav svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.dnav:hover {
+    background: rgb(34, 49, 79);
+    color: rgb(255, 255, 255);
+    border-color: rgb(34, 49, 79);
+}
+
+.dnav.swiper-button-disabled {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.dnav-prev {
+    left: -18px;
+}
+
+.dnav-next {
+    right: -18px;
+}
+
+.dest-swiper, .hotel-swiper {
+    padding: 6px 4px 14px;
+}
+
+.hotel-swiper .swiper-slide, .dest-swiper .swiper-slide {
+    height: auto;
+}
+
+.upcoming-hotels-section {
+    padding: 54px 0 48px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.upcoming-hotels-slider-wrap {
+    position: relative;
+}
+
+.upcoming-hotels-swiper {
+    padding: 6px 4px 18px;
+}
+
+.upcoming-hotels-swiper .swiper-slide {
+    height: auto;
+}
+
+.upcoming-hotel-card {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #eeeeea;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 12px 30px rgba(20, 28, 48, 0.08);
+}
+
+.upcoming-hotel-image {
+    position: relative;
+    aspect-ratio: 1.55 / 1;
+    overflow: hidden;
+}
+
+.upcoming-hotel-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.upcoming-hotel-card:hover .upcoming-hotel-image img {
+    transform: scale(1.04);
+}
+
+.upcoming-hotel-badge {
+    background: #efe1bd;
+    color: #6f5a25;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 19px;
+    border-radius: 20px;
+    font-size: 13px;
+    line-height: 1;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.upcoming-hotel-body {
+    padding: 16px 18px 18px;
+}
+
+.upcoming-hotel-body h3 {
+line-height: 126%;
+    letter-spacing: 0px;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0px 0px 7px;
+    color: rgb(31, 42, 68);
+}
+
+
+.upcoming-hotel-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    color: #4d5968;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.upcoming-hotel-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: rgb(119, 119, 119);
+    padding: 8px 0px;
+    font-size: 14px;
+    line-height: 1.2;
+    margin-right: 10px;
+    font-weight: 500;
+}
+
+.upcoming-hotel-meta i {
+    color: #5c6675;
+    font-size: 15px;
+}
+
+.upcoming-hotel-divider {
+    height: 1px;
+    margin: 16px 0 14px;
+    background: #e8e4dd;
+}
+
+.upcoming-hotel-label {
+    display: block;
+    margin-bottom: 10px;
+    color: rgb(31, 42, 68);
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.upcoming-hotel-amenities {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    color: #536070;
+    font-size: 24px;
+}
+
+.upcoming-hotel-amenities span:not(.upcoming-hotel-more) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+}
+
+.upcoming-hotel-more {
+    color: #536070;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.upcoming-hotel-btn {
+    background: #071325;
+    color: #ffffff;
+    margin: 15px 0;
+}
+
+.upcoming-hotel-btn:hover {
+    background: #c1442d;
+    color: #ffffff;
+}
+
+.sarovar-hotels-booking-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 14px;
+}
+
+h5.hotle-price {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 118%;
+    color: #2D3E50;
+}
+@media (max-width: 768px) {
+    .upcoming-hotels-section {
+        padding: 40px 0 36px;
+    }
+
+    .upcoming-hotels-swiper {
+        padding-right: 22px;
+    }
+
+    .upcoming-hotel-body {
+        padding: 14px 14px 16px;
+    }
+
+    .upcoming-hotel-body h3 {
+        font-size: 16px;
+    }
+
+    .upcoming-hotel-meta {
+        gap: 7px 10px;
+    }
+}
+
+@media (max-width: 575px) {
+    .upcoming-hotels-section .destinations-head {
+        margin-bottom: 18px;
+    }
+
+    .upcoming-hotels-slider-wrap .dnav {
+        display: none;
+    }
+
+    .upcoming-hotels-swiper {
+        padding-right: 36px;
+    }
+
+    .upcoming-hotel-image {
+        aspect-ratio: 1.48 / 1;
+    }
+}
+
+.hotel-sec {
+    padding: 56px 0px 40px;
+    background: rgb(255, 255, 255);
+}
+
+.hotel-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: rgb(255, 255, 255);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: rgba(20, 28, 48, 0.55) 0px -1px 0px -22px;
+    border: 1px solid rgb(198 198 204);
+}
+
+.hotel-card-img {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+
+.hotel-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hotel-card-icon {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 56px;
+    height: 56px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #FAFAF5;
+    border-radius: 50%;
+    color: #26364b;
+    z-index: 5;
+    border: 1.06px solid #F25E0766;
+}
+
+.hotel-card-icon img {
+    width: 36px;
+    height: 36px;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.hotel-card-body {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0%;
+    position: relative;
+    padding: 48px 20px 28px;
+}
+
+span.sub-heading{
+    font-weight: 200;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.1em;
+    text-align: center;
+    text-transform: uppercase;
+    color: rgb(31, 42, 68);
+    margin-bottom: 12px;
+}
+.hotel-name {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0px 0px 7px;
+    color: rgb(31, 42, 68);
+}
+
+.hotel-sub {
+    font-size: 15px;
+    color: #2D3E50;
+    margin: 0px 0px 14px;
+    font-weight: 500;
+    line-height: 173%;
+}
+
+
+
+.hotel-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+    justify-content: center;
+}
+
+
+.hotel-card-choose {
+    justify-content: space-between;
+    padding: 16px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.biz-friendly-sec {
+    padding: 48px 0px 64px;
+
+}
+
+.dest-card {
+    display: block;
+    position: relative;
+    height: 100%;
+    min-height: 270px;
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: rgba(20, 28, 48, 0.55) 0px 16px 38px -22px;
+}
+
+.dest-card img {
+    inset: 0px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.dest-card:hover img {
+    transform: scale(1.06);
+}
+
+.dest-card-overlay {
+    position: absolute;
+    inset: 0px;
+    background: linear-gradient(to top, rgba(11, 16, 30, 0.88) 0%, rgba(11, 16, 30, 0.35) 46%, rgba(11, 16, 30, 0.05) 78%);
+}
+
+.dest-card-content {
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    padding: 20px 20px 22px;
+}
+
+.dest-card-content h3 {
+    color: rgb(255, 255, 255);
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0px 0px 6px;
+}
+
+.dest-card-content p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0px;
+}
+
+@media (max-width: 1100px) {
+    .dnav-prev {
+        left: 2px;
+    }
+
+    .dnav-next {
+        right: 2px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hotel-sec {
+        padding: 40px 0px 28px;
+    }
+
+    .biz-friendly-sec {
+        padding: 36px 0px 48px;
+    }
+
+    .dnav {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dest-card img, .btn, .dnav {
+        transition: none;
+    }
+}
+
+.about-card-area {
+    padding-top: 50px;
+}
+
+.about-card-wraper-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+
+@media (max-width: 991px) {
+    .about-card-wraper-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .about-card-wraper-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.purpose-section {
+    width: 100%;
+    padding: 50px 0px;
+    background-color: rgb(12, 27, 45);
+    background-image: radial-gradient(circle at 20% 0%, rgba(255, 255, 255, 0.035) 0px, rgba(255, 255, 255, 0) 45%), repeating-radial-gradient(at 0% 0%, transparent 0px, transparent 11px, rgba(255, 255, 255, 0.024) 12px, transparent 13px);
+    box-sizing: border-box;
+}
+
+@media (max-width: 767px) {
+    .about-tabs {
+        gap: 10px;
+        padding: 25px 15px;
+    }
+
+    .about-tab {
+        min-width: auto;
+        width: 100%;
+        height: 52px;
+        padding: 0px 15px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-tabs {
+        flex-direction: column;
+    }
+
+    .about-tab {
+        max-width: 250px;
+    }
+}
+
+.purpose-heading {
+    text-align: center;
+    margin-bottom: 19px;
+}
+
+.purpose-heading span {
+    color: rgb(255, 255, 255);
+    line-height: 1;
+    font-weight: 600;
+    display: inline-block;
+    text-transform: uppercase;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.purpose-heading h2 {
+    margin: 0px;
+    color: rgb(255, 255, 255);
+    font-size: clamp(28px, 3.6vw, 56px);
+    letter-spacing: 0em;
+    font-weight: 400;
+    line-height: 120%;
+    font-family: "Noto sans-serif";
+}
+
+.purpose-card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    width: 100%;
+}
+
+.purpose-card {
+    padding: 43px 14px;
+    display: flex;
+    min-height: 160px;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+    background: rgba(5, 18, 32, 0.72);
+    border-radius: 9px;
+    box-sizing: border-box;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.purpose-card:hover {
+    transform: translateY(-3px);
+    background: rgba(5, 18, 32, 0.95);
+}
+
+.purpose-card h3 {
+    margin: 0px 0px 6px;
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+.purpose-card p {
+    margin: 0px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    line-height: 1.45;
+    font-weight: 400;
+}
+
+@media (max-width: 991px) {
+    .purpose-section {
+        padding: 45px 25px;
+    }
+
+    .purpose-heading {
+        margin-bottom: 25px;
+    }
+
+    .purpose-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .purpose-card {
+        min-height: 125px;
+        padding: 25px 20px;
+        border-radius: 10px;
+    }
+
+    .purpose-card h3 {
+        font-size: 18px;
+    }
+
+    .purpose-card p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 767px) {
+    .purpose-section {
+        padding: 40px 18px;
+    }
+
+    .purpose-heading {
+        margin-bottom: 22px;
+    }
+
+    .purpose-card-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .purpose-card {
+        min-height: 135px;
+        padding: 22px 13px 18px;
+        border-radius: 9px;
+    }
+}
+
+@media (max-width: 480px) {
+    .purpose-section {
+        padding: 35px 15px;
+    }
+
+    .purpose-card-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .purpose-card {
+        min-height: auto;
+        padding: 22px 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    .purpose-section {
+        padding: 30px 12px;
+    }
+
+    .purpose-card {
+        padding: 20px 15px;
+    }
+}
+
+.about-card-wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding-top: 22px;
+}
+
+.about-philosophy-area {
+    padding: 50px 0px;
+    background-color: rgb(250, 250, 245);
+}
+
+.about-card {
+    min-height: 120px;
+    padding: 15px 10px 12px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(238, 238, 238);
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.06) 0px 6px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.about-card-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 10px;
+    border: 1px solid rgb(220, 232, 231);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-card-icon img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    display: block;
+}
+
+.about-card p {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: rgb(34, 49, 79);
+    margin: 0px;
+}
+
+@media (max-width: 991px) {
+    .about-card-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .about-card {
+        min-height: 125px;
+    }
+}
+
+@media (max-width: 575px) {
+    .about-card-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .about-card {
+        min-height: 115px;
+        padding: 12px 8px;
+    }
+
+    .about-card-icon {
+        width: 44px;
+        height: 44px;
+        margin-bottom: 8px;
+    }
+
+    .about-card-icon img {
+        width: 29px;
+        height: 29px;
+    }
+
+    .about-card p {
+        font-size: 12px;
+    }
+}
+
+.wedding-gallery-section {
+    width: 100%;
+    padding: 50px 0px 60px;
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    overflow: hidden;
+}
+
+.wedding-gallery-section::before {
+    content: "";
+    position: absolute;
+    inset: 0px;
+    pointer-events: none;
+    background-image: url("../images/offers-banner-img.png");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: cover;
+    opacity: 0.6;
+    z-index: 0;
+}
+
+.wedding-gallery-head {
+    text-align: center;
+    padding-bottom: 17px;
+}
+
+.wedding-gallery-container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0px auto;
+    padding: 0px 22px;
+    position: relative;
+    z-index: 2;
+}
+
+.weddingGallerySlider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.weddingGallerySlider .swiper-wrapper {
+    align-items: stretch;
+}
+
+.weddingGallerySlider .swiper-slide {
+    width: 100%;
+    height: auto;
+}
+
+.wedding-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    width: 100%;
+}
+
+.wedding-gallery-item {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 15px;
+    position: relative;
+    background: rgb(238, 238, 238);
+}
+
+.wedding-gallery-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center center;
+    transition: transform 0.5s;
+}
+
+.wedding-gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+.wedding-gallery-pagination {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    position: relative !important;
+    left: auto !important;
+    bottom: auto !important;
+}
+
+.wedding-gallery-pagination .swiper-pagination-bullet {
+    width: 7px;
+    height: 7px;
+    background: rgb(214, 214, 214);
+    opacity: 1;
+    border-radius: 50%;
+    margin: 0px 3px !important;
+}
+
+.wedding-gallery-pagination .swiper-pagination-bullet-active {
+    width: 16px;
+    height: 16px;
+    background: transparent;
+    border: 1px solid rgb(224, 75, 67);
+    position: relative;
+}
+
+.wedding-gallery-pagination .swiper-pagination-bullet-active::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 6px;
+    height: 6px;
+    background: rgb(224, 75, 67);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+@media (min-width: 1400px) {
+    .wedding-gallery-container {
+        max-width: 1320px;
+    }
+
+    .wedding-gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+    }
+
+    .wedding-gallery-item {
+        height: 500px;
+    }
+}
+
+@media (max-width: 1199px) {
+    .wedding-gallery-section {
+        padding: 40px 0px 50px;
+    }
+
+    .wedding-gallery-container {
+        padding: 0px 20px;
+    }
+
+    .wedding-gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+    }
+
+    .wedding-gallery-item {
+        height: 420px;
+        border-radius: 14px;
+    }
+}
+
+@media (max-width: 991px) {
+    .wedding-gallery-section {
+        padding-top: 30px;
+        padding-bottom: 35px;
+    }
+
+    .wedding-gallery-container {
+        padding: 0px 16px;
+    }
+
+    .wedding-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .wedding-gallery-item {
+        height: 350px;
+        border-radius: 13px;
+    }
+
+    .wedding-gallery-pagination {
+        margin-top: 14px;
+    }
+}
+
+@media (max-width: 767px) {
+    .wedding-gallery-section {
+        padding: 20px 0px 25px;
+    }
+
+    .wedding-gallery-container {
+        padding: 0px 12px;
+    }
+
+    .wedding-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .wedding-gallery-item {
+        height: 280px;
+        border-radius: 11px;
+    }
+
+    .wedding-gallery-item img {
+        object-position: center center;
+    }
+
+    .wedding-gallery-pagination {
+        margin-top: 12px;
+    }
+
+    .wedding-gallery-pagination .swiper-pagination-bullet {
+        width: 6px;
+        height: 6px;
+    }
+
+    .wedding-gallery-pagination .swiper-pagination-bullet-active {
+        width: 15px;
+        height: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .wedding-gallery-section {
+        padding: 15px 0px 25px;
+    }
+
+    .wedding-gallery-container {
+        padding: 0px 10px;
+    }
+
+    .wedding-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .wedding-gallery-item {
+        height: 220px;
+        border-radius: 9px;
+    }
+
+    .wedding-gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 360px) {
+    .wedding-gallery-container {
+        padding: 0px 8px;
+    }
+
+    .wedding-gallery-grid {
+        gap: 7px;
+    }
+
+    .wedding-gallery-item {
+        height: 135px;
+        border-radius: 8px;
+    }
+}
+
+.magicalrea-card-slider{
+padding-top: 50px;
+}
+
+.leisure-story-section {
+    width: 100%;
+    padding: 64px 0;
+    background: #fbfaf6;
+}
+
+.heritage-story-section {
+    background: #ffffff;
+}
+
+.leisure-story-head {
+    width: min(100%, 980px);
+    margin: 0 auto 34px;
+    text-align: center;
+}
+
+.leisure-story-head .destinations-title {
+    margin: 4px 0 10px;
+}
+
+.leisure-story-head .stay-content-tilte {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.mountain-call-wrap {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: min(100%, 980px);
+    margin: 0 auto;
+}
+
+.mountain-call-image {
+    width: 73%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.mountain-call-image img,
+.heritage-story-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.mountain-call-image img {
+    aspect-ratio: 1.85 / 1;
+}
+
+.leisure-hotel-list-card {
+    background: #ffffff;
+    border: 1px solid #ece8df;
+    border-radius: 12px;
+    box-shadow: 0 14px 34px rgba(23, 34, 52, 0.12);
+}
+
+.mountain-call-list {
+    position: absolute;
+    top: 48px;
+    right: 0;
+    width: 42%;
+    padding: 24px 26px;
+}
+
+.leisure-hotel-list-card ul {
+    display: grid;
+    gap: 9px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.leisure-hotel-list-card li {
+    position: relative;
+    padding-left: 16px;
+    color: #1f2a44;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.leisure-hotel-list-card li::before {
+    content: "";
+    position: absolute;
+    top: 7px;
+    left: 0;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #d74431;
+}
+
+.heritage-story-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    width: min(100%, 980px);
+    margin: 0 auto;
+}
+
+.heritage-story-card {
+    overflow: hidden;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid #ece8df;
+    box-shadow: 0 14px 34px rgba(23, 34, 52, 0.08);
+}
+
+.heritage-story-image {
+    height: 240px;
+    overflow: hidden;
+}
+
+.heritage-story-card .leisure-hotel-list-card {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 24px 28px 28px;
+}
+
+@media (max-width: 991px) {
+    .leisure-story-section {
+        padding: 48px 0;
+    }
+
+    .mountain-call-image {
+        width: 100%;
+    }
+
+    .mountain-call-list {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: 88%;
+        margin: -44px auto 0;
+    }
+
+    .heritage-story-grid {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .leisure-story-head {
+        margin-bottom: 24px;
+    }
+
+    .heritage-story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mountain-call-list {
+        width: 92%;
+        padding: 20px;
+    }
+
+    .heritage-story-image {
+        height: 220px;
+    }
+}
+
+
+/* =========================================
+   COMMUNITY IMPACT SECTION
+========================================= */
+
+.community-impact-section {
+    width: 100%;
+    padding: 4px 0 30px;
+    overflow: hidden;
+}
+
+.community-impact-banner {
+    width: 100%;
+    height: 340px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    border-radius: 9px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    padding: 30px;
+}
+
+.community-impact-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgb(8 27 45 / 73%) 0%, rgb(8 27 45 / 94%) 100%);
+    z-index: 1;
+}
+
+
+.community-impact-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding-top: 13px;
+}
+
+.community-impact-label {
+    display: block;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.community-impact-content h2 {
+    color: #ffffff;
+}
+
+.community-impact-content p {
+    width: 100%;
+    color: rgb(204 200 200 / 88%);
+    text-align: center;
+}
+
+.community-impact-body p{
+    color: #2D3E50;
+}
+
+.community-impact-cards {
+    position: relative;
+    z-index: 5;
+    width: 90%;
+    margin: -80px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.community-impact-card {
+    min-height: 156px;
+    background: #ffffff;
+    border-radius: 9px;
+    padding: 26px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.08);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+    gap: 13px;
+}
+
+.community-impact-card:hover {
+    transform: translateY(-5px);
+    box-shadow:
+        0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+.community-impact-icon {
+        width: 56px;
+    height: 56px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #FAFAF5;
+    border-radius: 50%;
+    color: #26364b;
+    z-index: 5;
+border: 1.27px solid #F25E0766
+
+}
+
+.community-impact-card:nth-child(1)
+.community-impact-icon {
+    border-color: #f0d9c9;
+    color: #687785;
+}
+
+.community-impact-card:nth-child(2)
+.community-impact-icon {
+    border-color: #d6e8e5;
+    color: #687785;
+}
+
+.community-impact-card:nth-child(3)
+.community-impact-icon {
+    border-color: #efd9dc;
+    color: #687785;
+}
+
+.community-impact-icon img {
+    width: 35px;
+    height: 35px;
+    display: block;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .community-impact-banner {
+        height: 230px;
+    }
+
+    .community-impact-content {
+        padding-top: 32px;
+    }
+
+
+    .community-impact-cards {
+        width: 94%;
+        margin-top: -65px;
+        gap: 10px;
+    }
+
+    .community-impact-card {
+        padding: 23px 12px 18px;
+        min-height: 150px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .community-impact-section {
+        padding: 10px 0 30px;
+    }
+    .community-impact-banner {
+        height: 310px;
+        border-radius: 10px;
+    }
+
+    .community-impact-content {
+        width: 88%;
+        padding-top: 32px;
+    }
+
+    .community-impact-cards {
+        width: 88%;
+        margin-top: -85px;
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .community-impact-card {
+        min-height: 165px;
+
+        padding: 25px 25px 22px;
+    }
+
+    .community-impact-icon {
+        width: 48px;
+        height: 48px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .community-impact-banner {
+        height: 325px;
+    }
+
+
+    .community-impact-cards {
+        width: 90%;
+    }
+
+}
+
+
+
+
+.image-gallery-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+.image-gallery-card {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.image-gallery-card-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.image-gallery-card-image {
+    width: 100%;
+    aspect-ratio: 1.75 / 1;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.image-gallery-card-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.image-gallery-card:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-popup {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, 0.86);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.gallery-popup.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.gallery-popup-content {
+    position: relative;
+    width: min(100%, 980px);
+}
+
+.gallery-popup-close {
+    position: absolute;
+    top: -44px;
+    right: 0;
+    z-index: 3;
+    width: 38px;
+    height: 38px;
+    border: 0;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #111111;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.gallery-popup-swiper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.gallery-popup-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #111111;
+}
+
+.gallery-popup-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+.gallery-popup-nav {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 42px;
+    height: 42px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.95);
+    color: #111111;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+
+.gallery-popup-prev {
+    left: 14px;
+}
+
+.gallery-popup-next {
+    right: 14px;
+}
+
+.gallery-popup .gallery-popup-pagination {
+    position: static !important;
+    width: 100%;
+    margin-top: 16px;
+    text-align: center;
+    transform: none !important;
+}
+
+.gallery-popup .gallery-popup-pagination.swiper-pagination-bullets {
+    bottom: auto !important;
+    left: auto !important;
+}
+
+.gallery-popup .gallery-popup-pagination .swiper-pagination-bullet {
+    width: 9px;
+    height: 9px;
+    background: rgba(255, 255, 255, 0.75);
+    opacity: 1;
+}
+
+.gallery-popup .gallery-popup-pagination .swiper-pagination-bullet-active {
+    background: #ffffff;
+}
+
+/* =========================================
+   WEDDING GALLERY POPUP MODAL (CENTERED)
+========================================= */
+.wedding-gallery-modal {
+    position: fixed !important;
+    inset: 0 !important;
+    top: 0 !important;
+    left: 0 !important;
+    z-index: 999999 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    padding: 20px !important;
+    background: rgba(0, 0, 0, 0.88) !important;
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+    cursor: pointer !important;
+    animation: modalFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.wedding-gallery-popup-inner {
+    position: relative !important;
+    width: min(92vw, 1000px) !important;
+    height: min(85vh, 700px) !important;
+    background: #0d0d0d !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    cursor: default !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: auto !important;
+}
+
+.wedding-gallery-close {
+    position: fixed !important;
+    top: 24px !important;
+    right: 24px !important;
+    z-index: 1000000 !important;
+    width: 44px !important;
+    height: 44px !important;
+    border: none !important;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, 0.95) !important;
+    color: #111111 !important;
+    font-size: 28px !important;
+    font-weight: 400 !important;
+    line-height: 1 !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4) !important;
+}
+
+.wedding-gallery-close:hover {
+    background: #ffffff !important;
+    color: #000000 !important;
+    transform: scale(1.1) !important;
+}
+
+.weddingPopupSwiper {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.weddingPopupSwiper .swiper-slide {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 100% !important;
+    width: 100% !important;
+}
+
+.wedding-popup-image {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 350px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.wedding-popup-image img {
+    object-fit: contain !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    border-radius: 8px !important;
+}
+
+.weddingPopupSwiper .swiper-button-next,
+.weddingPopupSwiper .swiper-button-prev {
+    width: 46px !important;
+    height: 46px !important;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, 0.9) !important;
+    color: #111111 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+    transition: all 0.2s ease !important;
+}
+
+.weddingPopupSwiper .swiper-button-next:after,
+.weddingPopupSwiper .swiper-button-prev:after {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+}
+
+.weddingPopupSwiper .swiper-button-next:hover,
+.weddingPopupSwiper .swiper-button-prev:hover {
+    background: #ffffff !important;
+    transform: scale(1.1) !important;
+}
+
+.weddingPopupSwiper .swiper-pagination-bullet {
+    background: rgba(255, 255, 255, 0.6) !important;
+    width: 10px !important;
+    height: 10px !important;
+}
+
+.weddingPopupSwiper .swiper-pagination-bullet-active {
+    background: #ffffff !important;
+    width: 24px !important;
+    border-radius: 6px !important;
+}
+
+
+@media (max-width: 991px) {
+
+    .image-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .image-gallery-card-image {
+        aspect-ratio: 1.6 / 1;
+    }
+}
+
+
+@media (max-width: 575px) {
+
+    .image-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .image-gallery-card-image {
+        aspect-ratio: 1.4 / 1;
+        border-radius: 8px;
+    }
+
+    .gallery-popup {
+        padding: 16px;
+    }
+
+    .gallery-popup-close {
+        top: -42px;
+        width: 34px;
+        height: 34px;
+        font-size: 24px;
+    }
+
+    .gallery-popup-image {
+        aspect-ratio: 4 / 5;
+    }
+
+    .gallery-popup-nav {
+        width: 36px;
+        height: 36px;
+    }
+
+    .gallery-popup-prev {
+        left: 8px;
+    }
+
+    .gallery-popup-next {
+        right: 8px;
+    }
+
+}
+
+
+
+
+
+
+/* =========================================
+   WEEKEND MOODS SECTION
+========================================= */
+
+.weekend-moods-section {
+  width: 100%;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.weekend-moods-heading {
+  margin-bottom: 35px;
+}
+
+.weekend-moods-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.weekend-moods-title {
+  margin: 0;
+}
+
+
+/* =========================================
+   SLIDER WRAPPER
+========================================= */
+
+.weekend-moods-slider-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.weekend-moods-swiper {
+  width: 100%;
+  overflow: hidden;
+}
+
+
+/* =========================================
+   SLIDE
+========================================= */
+
+.weekend-moods-swiper .swiper-slide {
+  height: auto;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.weekend-mood-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 520px;
+  overflow: hidden;
+  border-radius: 24px;
+  text-decoration: none;
+  background: #ddd;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.weekend-mood-image {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+
+  transition: transform 0.5s ease;
+}
+
+
+/* =========================================
+   DARK GRADIENT
+========================================= */
+
+.weekend-mood-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0) 40%,
+      rgba(0, 0, 0, 0.15) 55%,
+      rgba(10, 8, 20, 0.85) 100%
+    );
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.weekend-mood-content {
+  position: absolute;
+
+  left: 20px;
+  right: 20px;
+  bottom: 32px;
+
+  z-index: 2;
+
+  text-align: center;
+}
+
+.weekend-mood-content h3 {
+  margin: 0;
+
+  color: #fff;
+
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================
+   HOVER
+========================================= */
+
+.weekend-mood-card:hover .weekend-mood-image {
+  transform: scale(1.05);
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.weekend-moods-nav {
+  position: absolute;
+
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 52px;
+  height: 52px;
+
+  border: 0;
+  border-radius: 50%;
+
+  background: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  z-index: 10;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.weekend-moods-nav i {
+  font-size: 24px;
+  line-height: 1;
+  color: #596579;
+}
+
+.weekend-moods-prev {
+  left: -26px;
+}
+
+.weekend-moods-next {
+  right: -26px;
+}
+
+.weekend-moods-nav:hover {
+  background: #f5f5f5;
+}
+
+.weekend-moods-prev:hover {
+  transform: translateY(-50%) scale(1.05);
+}
+
+.weekend-moods-next:hover {
+  transform: translateY(-50%) scale(1.05);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1199px) {
+
+  .weekend-mood-card {
+    height: 480px;
+    border-radius: 22px;
+  }
+
+  .weekend-mood-content h3 {
+    font-size: 26px;
+  }
+
+  .weekend-moods-prev {
+    left: -18px;
+  }
+
+  .weekend-moods-next {
+    right: -18px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .weekend-moods-section {
+    padding: 55px 0;
+  }
+
+  .weekend-moods-heading {
+    margin-bottom: 25px;
+  }
+
+  .weekend-mood-card {
+    height: 460px;
+    border-radius: 20px;
+  }
+
+  .weekend-mood-content {
+    bottom: 28px;
+  }
+
+  .weekend-mood-content h3 {
+    font-size: 24px;
+  }
+
+  .weekend-moods-nav {
+    width: 44px;
+    height: 44px;
+  }
+
+  .weekend-moods-nav i {
+    font-size: 20px;
+  }
+
+  .weekend-moods-prev {
+    left: -12px;
+  }
+
+  .weekend-moods-next {
+    right: -12px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 575px) {
+
+  .weekend-mood-card {
+    height: 500px;
+    border-radius: 20px;
+  }
+
+  .weekend-mood-content {
+    bottom: 30px;
+    left: 15px;
+    right: 15px;
+  }
+
+  .weekend-mood-content h3 {
+    font-size: 25px;
+  }
+
+  .weekend-moods-prev {
+    left: -15px;
+  }
+
+  .weekend-moods-next {
+    right: -15px;
+  }
+}
+

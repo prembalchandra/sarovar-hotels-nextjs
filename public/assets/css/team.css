@@ -1,0 +1,1315 @@
+ /* ---------- Tokens ---------- */
+ :root {
+     --lt-navy: #1b2a4a;
+     --lt-navy-soft: #2c3e60;
+     --lt-text: #5a6472;
+     --lt-muted: #8a93a2;
+     --lt-line: #e7eaf0;
+     --lt-card: #ffffff;
+     --lt-bg: #f4f6fa;
+     --lt-shadow: 0 10px 30px rgba(27, 42, 74, .08);
+     --lt-shadow-hover: 0 18px 45px rgba(27, 42, 74, .16);
+     --lt-radius: 14px;
+     --lt-ease: cubic-bezier(.2, .7, .2, 1);
+ }
+
+ .leadership-team-section-area {
+     padding: 50px 0;
+     background-color: #FAFAF5;
+ }
+
+
+ .leadership-team-grid {
+     display: grid;
+     grid-template-columns: repeat(4, 1fr);
+     gap: 21px 21px;
+ }
+
+ /* ---------- Card ---------- */
+ .leadership-team-card-area {
+     background: var(--lt-card);
+     border-radius: var(--lt-radius);
+     overflow: hidden;
+     padding: 8px;
+     height: 100%;
+     border: 1px solid #dbdbdbde;
+     display: flex;
+     flex-direction: column;
+     box-shadow: var(--lt-shadow);
+     transition: transform .35s var(--lt-ease), box-shadow .35s var(--lt-ease);
+ }
+
+ .leadership-team-card-area:hover {
+     box-shadow: var(--lt-shadow-hover);
+ }
+
+ .leadership-team-img-box {
+     background: #F3F3F5;
+     border-radius: 11px 11px 0px 0px;
+ }
+
+ .leadership-team-img-area {
+     position: relative;
+     width: 100%;
+     aspect-ratio: 1/1;
+     overflow: hidden;
+ }
+
+ .leadership-team-img-area img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     object-position: top center;
+     display: block;
+     transition: transform .5s var(--lt-ease);
+ }
+
+ .leadership-team-card-area:hover .leadership-team-img-area img {
+     transform: scale(1.05);
+ }
+
+ .leadership-team-contnet {
+     padding: 15px 13px 12px;
+     display: flex;
+     flex-direction: column;
+     flex: 1;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .leadership-team-dateals {
+     flex: 1;
+     text-align: center;
+ }
+
+ .leadership-team-name {
+     margin: 0 0 6px;
+     font-size: 18px;
+     font-weight: 700;
+     color: var(--lt-navy);
+     line-height: 1.3;
+ }
+
+ .leadership-team-tltle {
+     margin: 0;
+     font-size: 15px;
+     line-height: 1.55;
+     color: var(--lt-muted);
+     text-transform: capitalize;
+ }
+
+ .leadership-team-viwe-area {
+     margin-top: 18px;
+ }
+
+ .leadership-team-profile {
+     display: inline-flex;
+     align-items: center;
+     gap: 8px;
+     color: var(--lt-navy);
+     text-decoration: none;
+     padding: 10px 18px;
+     border: 1.5px solid var(--lt-navy);
+     border-radius: 50px;
+     background: background .2s ease;
+     cursor: pointer;
+     font-family: "Noto Sans", sans-serif;
+     font-weight: 700;
+     font-style: normal;
+     /* Bold is controlled by font-weight */
+     font-size: 13px;
+     transition: background 0.2s ease;
+     line-height: 130%;
+     letter-spacing: 0.06em;
+     /* 6% */
+     text-align: center;
+     text-transform: uppercase;
+ }
+
+ .leadership-team-profile::after {
+     content: "\2192";
+     transition: transform .3s var(--lt-ease);
+     rotate: 314deg;
+     font-size: 20px;
+ }
+
+ .leadership-team-profile:hover {
+     background: #c1442d;
+     color: #fff;
+     border: none;
+ }
+
+ .leadership-team-profile:hover::after {
+     transform: translateX(4px);
+ }
+
+ .leadership-team-profile:focus-visible {
+     outline: 3px solid #9db4de;
+     outline-offset: 2px;
+ }
+
+ /* ---------- Modal ---------- */
+ .lt-modal {
+     position: fixed;
+     inset: 0;
+     z-index: 9999;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 24px;
+     background: rgba(15, 23, 42, .55);
+     backdrop-filter: blur(3px);
+     opacity: 0;
+     visibility: hidden;
+     transition: opacity .3s var(--lt-ease), visibility .3s var(--lt-ease);
+ }
+
+ .lt-modal.is-open {
+     opacity: 1;
+     visibility: visible;
+ }
+
+ .lt-modal-dialog {
+     position: relative;
+     width: 100%;
+     max-width: 900px;
+     max-height: 90vh;
+     overflow: auto;
+     background: #fff;
+     border-radius: 16px;
+     box-shadow: 0 30px 80px rgba(15, 23, 42, .4);
+     transform: translateY(24px) scale(.98);
+     transition: transform .35s var(--lt-ease);
+ }
+
+ .lt-modal.is-open .lt-modal-dialog {
+     transform: translateY(0) scale(1);
+ }
+
+ .lt-modal-close {
+     position: absolute;
+     top: 16px;
+     right: 16px;
+     width: 38px;
+     height: 38px;
+     border: none;
+     border-radius: 50%;
+     background: #f1f3f8;
+     color: var(--lt-navy);
+     font-size: 20px;
+     line-height: 1;
+     cursor: pointer;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     transition: background .25s, transform .25s;
+ }
+
+ .lt-modal-close:hover {
+     background: #e0e5ef;
+     transform: rotate(90deg);
+ }
+
+ .lt-modal-close:focus-visible {
+     outline: 3px solid #9db4de;
+     outline-offset: 2px;
+ }
+
+ .lt-modal-body {
+     display: grid;
+     grid-template-columns: 230px 1fr;
+     gap: 36px;
+     padding: 44px 44px 40px;
+ }
+
+ .lt-modal-aside {
+     text-align: center;
+ }
+
+ .lt-modal-photo {
+     width: 100%;
+     aspect-ratio: 1/1;
+     object-fit: cover;
+     border-radius: 12px;
+     background: #eef1f6;
+ }
+
+ .lt-modal-years {
+     margin-top: 14px;
+     font-size: 15px;
+     font-weight: 600;
+     color: var(--lt-navy);
+ }
+
+ .lt-modal-name {
+     margin: 0 0 4px;
+     font-size: 30px;
+     font-weight: 700;
+     color: var(--lt-navy);
+     line-height: 1.15;
+ }
+
+ .lt-modal-title {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     text-transform: capitalize;
+     color: var(--lt-navy-soft);
+     letter-spacing: .3px;
+ }
+
+ .lt-modal-bio p {
+     margin: 0 0 16px;
+     font-size: 14.5px;
+     line-height: 1.7;
+     color: var(--lt-text);
+ }
+
+ .lt-modal-bio p:last-child {
+     margin-bottom: 0;
+ }
+
+ /* ---------- Responsive ---------- */
+ @media (max-width:1024px) {
+     .leadership-team-grid {
+         grid-template-columns: repeat(3, 1fr);
+     }
+ }
+
+ @media (max-width:768px) {
+     .leadership-team-section-area {
+         padding: 50px 0;
+     }
+
+     .leadership-team-grid {
+         grid-template-columns: repeat(2, 1fr);
+         gap: 20px;
+     }
+
+     .lt-modal-body {
+         grid-template-columns: 1fr;
+         gap: 22px;
+         padding: 52px 24px 30px;
+         text-align: center;
+     }
+
+     .lt-modal-aside {
+         max-width: 220px;
+         margin: 0 auto;
+     }
+
+     .lt-modal-name {
+         font-size: 24px;
+     }
+
+     .lt-modal-bio p {
+         text-align: left;
+     }
+ }
+
+ @media (max-width:480px) {
+     .leadership-team-grid {
+         grid-template-columns: 1fr;
+         gap: 22px;
+     }
+
+     .leadership-team-name {
+         font-size: 18px;
+     }
+ }
+
+ @media (prefers-reduced-motion:reduce) {
+     * {
+         transition: none !important;
+     }
+ }
+
+
+
+/* ==============================
+   JOURNEY SECTION
+================================ */
+
+.journey-section-area {
+    width: 100%;
+    padding: 50px 0;
+}
+
+
+
+.journey-bg-img {
+    position: relative;
+    width: 100%;
+    min-height: 330px;
+    overflow: hidden;
+    border-radius: 17px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.16);
+}
+
+
+.journey-bg-img::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgb(1 8 15 / 98%) 0%, rgb(1 10 18 / 94%) 35%, rgb(5 24 42 / 86%) 60%, rgba(5, 24, 42, 0.08) 100%);
+    z-index: 1;
+}
+
+.journey-content-area {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+}
+
+.journey-content {
+    width: 100%;
+    padding: 78px 43px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 10px;
+        max-width: 700px;
+}
+.journey-content h2 {
+    color: #fff;
+}
+.journey-content p{
+    color: #fff;
+}
+
+.find-destination-section {
+    padding: 90px 0;
+    background: #fff;
+}
+
+.find-destination-section .srcn-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+
+.hotel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+
+.hotel-previce {
+    border-radius: 2px;
+    border: 1px dotted #fff;
+    padding: 7px 12px;
+    margin-top: 5px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+
+
+@media (max-width: 767px) {
+
+
+    .hotel-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+
+}
+
+@media (max-width: 480px) {
+
+    .hotel-card-img {
+        height: 210px;
+    }
+}
+
+
+
+
+
+/* ==========================================
+   DISCOVER INDIA SECTION
+========================================== */
+
+.discover-friendly-sec {
+    width: 100%;
+    padding: 70px 20px;
+    background: #f7f7f2;
+}
+
+
+.discover-india-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    width: 100%;
+}
+.discover-india-card {
+    width: 100%;
+    overflow: hidden;
+}
+.discover-india-link {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 310px;
+    overflow: hidden;
+    border-radius: 11px;
+    text-decoration: none;
+    background: #ddd;
+}
+
+.discover-india-link > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.7s ease;
+}
+.discover-india-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 65%;
+    z-index: 1;
+    background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.08) 20%, rgb(0 0 0 / 66%) 48%, rgb(0 0 0 / 99%) 75%, #000 100%);
+    pointer-events: none;
+}
+
+.discover-card-content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    padding: 26px 23px 25px;
+    color: #fff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+.discover-card-content h3 {
+    color: #fff;
+    font-size: 21px;
+    line-height: 1.1;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.discover-icon {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #fff;
+}
+
+.discover-icon img {
+    width: 18px;
+    height: 26px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.discover-icon span {
+    color: #fff;
+    font-size: 14px;
+    line-height: 1;
+    font-weight: 400;
+}
+.discover-india-link:hover > img {
+    transform: scale(1.07);
+}
+.discover-card-content h3,
+.discover-icon,
+.discover-card-button {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.discover-india-link:hover .discover-card-content h3 {
+    transform: translateY(-4px);
+}
+
+.discover-card-button {
+    align-items: center;
+    background: #c9382c;
+    border-radius: 999px;
+    color: #ffffff;
+    display: inline-flex;
+    font-size: 13px;
+    font-weight: 700;
+    gap: 8px;
+    height: 40px;
+    justify-content: center;
+    margin-top: 8px;
+    opacity: 0;
+    padding: 8px 18px;
+    text-transform: uppercase;
+    transform: translateY(12px);
+}
+
+.discover-india-link:hover .discover-card-button,
+.discover-india-link:focus-visible .discover-card-button {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.discover-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 34px;
+}
+
+.discover-pagination-numbers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.discover-pagination-btn,
+.discover-pagination-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #d9d9cf;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #1f2a44;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.discover-pagination-btn:hover,
+.discover-pagination-number:hover,
+.discover-pagination-number.active {
+    background: #1f2a44;
+    border-color: #1f2a44;
+    color: #ffffff;
+}
+
+.discover-pagination-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+}
+
+.discover-pagination-btn:disabled:hover {
+    background: #ffffff;
+    border-color: #d9d9cf;
+    color: #1f2a44;
+}
+
+@media (max-width: 991px) {
+
+    .discover-friendly-sec {
+        padding: 55px 18px;
+    }
+
+    .discover-india-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .discover-india-link {
+        height: 360px;
+        border-radius: 22px;
+    }
+
+    .destination-filter-bar {
+        border-radius: 24px;
+        grid-template-columns: 1fr;
+        max-width: 620px;
+    }
+
+    .destination-filter-control {
+        border-bottom: 1px solid #dfd5c8;
+        border-right: 0;
+        min-height: 86px;
+        padding: 18px 24px;
+    }
+
+
+    .discover-card-content {
+        padding: 30px 25px 28px;
+    }
+
+    .discover-card-content h3 {
+        font-size: 26px;
+    }
+
+    .discover-icon span {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .discover-friendly-sec {
+        padding: 40px 14px;
+    }
+
+    .discover-india-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .discover-india-link {
+        height: 420px;
+        border-radius: 24px;
+    }
+
+    .discover-card-content {
+        padding: 30px 24px 27px;
+    }
+
+    .discover-card-content h3 {
+        font-size: 28px;
+    }
+
+    .discover-card-button {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .discover-icon {
+        gap: 10px;
+    }
+
+    .discover-icon span {
+        font-size: 19px;
+    }
+
+    .discover-pagination {
+        margin-top: 26px;
+    }
+}
+@media (max-width: 480px) {
+
+    .discover-friendly-sec {
+        padding: 30px 12px;
+    }
+
+    
+    .discover-india-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .discover-india-link {
+        height: 360px;
+        border-radius: 22px;
+    }
+
+    .discover-card-content {
+        padding: 28px 22px 25px;
+    }
+
+    .discover-card-content h3 {
+        font-size: 28px;
+        margin-bottom: 13px;
+    }
+
+    .discover-icon span {
+        font-size: 18px;
+    }
+
+    .discover-icon::before {
+        width: 24px;
+        height: 24px;
+        font-size: 16px;
+    }
+}
+
+
+.explore-card-hotels-sec {
+    width: 100%;
+    padding: 70px 20px;
+    background: #f7f7f2;
+}
+
+.explore-card-hotels-sec .dest-head {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.explore-card-hotel-inner {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.explore-card-hotel-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 310px;
+    overflow: hidden;
+    border-radius: 11px;
+    background: #dddddd;
+    text-decoration: none;
+}
+
+.explore-card-hotel-card > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.7s ease;
+}
+
+.explore-card-hotel-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.08) 22%, rgba(0, 0, 0, 0.68) 64%, #000 100%);
+}
+
+.explore-card-hotel-content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 26px 22px 25px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.explore-card-hotel-content h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.explore-card-hotel-card:hover > img {
+    transform: scale(1.07);
+}
+
+.explore-hotel-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 34px;
+}
+
+.explore-hotel-page-numbers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.explore-hotel-page-btn,
+.explore-hotel-page-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #d9d9cf;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #1f2a44;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.explore-hotel-page-btn:hover,
+.explore-hotel-page-number:hover,
+.explore-hotel-page-number.active {
+    background: #1f2a44;
+    border-color: #1f2a44;
+    color: #ffffff;
+}
+
+.explore-hotel-page-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+}
+
+.explore-hotel-page-btn:disabled:hover {
+    background: #ffffff;
+    border-color: #d9d9cf;
+    color: #1f2a44;
+}
+
+@media (max-width: 991px) {
+    .explore-card-hotels-sec {
+        padding: 55px 18px;
+    }
+
+    .explore-card-hotel-inner {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .explore-card-hotel-card {
+        height: 360px;
+        border-radius: 22px;
+    }
+
+    .explore-card-hotel-content h3 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 767px) {
+    .explore-card-hotels-sec {
+        padding: 40px 14px;
+    }
+
+    .explore-card-hotel-inner {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .explore-card-hotel-card {
+        height: 420px;
+        border-radius: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .explore-card-hotels-sec {
+        padding: 30px 12px;
+    }
+
+    .explore-card-hotel-card {
+        height: 360px;
+        border-radius: 22px;
+    }
+}
+
+
+
+.explore-india-section {
+  background: #f8f5ee;
+}
+
+.explore-india-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.explore-india-heading {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.destination-filter-bar {
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #f0e2ca;
+    border-radius: 999px;
+    box-shadow: 0 16px 34px rgba(37, 31, 21, 0.08);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 280px;
+    margin: 0 auto 36px;
+    max-width: 760px;
+    overflow: visible;
+    position: relative;
+    z-index: 5;
+}
+
+.destination-filter-control {
+    align-items: center;
+    border-right: 1px solid #dfd5c8;
+    cursor: pointer;
+    display: grid;
+    gap: 12px;
+    grid-template-columns: auto minmax(0, 1fr);
+    height: 100%;
+    margin: 0;
+  padding: 14px 22px;
+    position: relative;
+}
+
+.destination-filter-icon {
+   align-items: center;
+    color: #303942;
+    display: inline-flex;
+    font-size: 20px;
+    justify-content: center;
+    width: 10px;
+}
+
+.destination-filter-copy {
+    display: grid;
+    gap: 5px;
+    min-width: 0;
+}
+
+.destination-filter-label {
+  color: #606163;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+.destination-filter-control select {
+    appearance: none;
+    background: transparent
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%231f2a44' d='M1.41.59 6 5.17 10.59.59 12 2l-6 6-6-6z'/%3E%3C/svg%3E")
+        no-repeat right center;
+    border: 0;
+    color: #303942;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+    min-width: 0;
+    outline: 0;
+    padding: 0 24px 0 0;
+    width: 100%;
+}
+
+.destination-filter-trigger {
+    align-items: center;
+    background: transparent;
+    border: 0;
+    color: #303942;
+    cursor: pointer;
+    display: flex;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    justify-content: space-between;
+    line-height: 1.2;
+    min-width: 0;
+    outline: 0;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+}
+
+.destination-filter-trigger span {
+   overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 13px;
+    color: #000;
+}
+
+.destination-filter-trigger i {
+    color: #1f2a44;
+    flex: 0 0 auto;
+    font-size: 13px;
+    margin-left: 14px;
+    transition: transform 0.2s ease;
+}
+
+.destination-filter-control.is-open .destination-filter-trigger i {
+    transform: rotate(180deg);
+}
+
+.destination-search-menu {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 20px 45px rgba(31, 42, 68, 0.18);
+    left: 12px;
+    min-width: 300px;
+    overflow: hidden;
+    padding: 12px 8px 10px;
+    position: absolute;
+    right: 12px;
+    top: calc(100% + 8px);
+    z-index: 50;
+}
+
+.destination-search-input {
+    background: #fffdf8;
+    border: 1px solid #df3d32;
+    border-radius: 8px;
+    color: #303942;
+    font-family: inherit;
+    font-size: 18px;
+    height: 48px;
+    outline: 0;
+    padding: 10px 14px;
+    width: 100%;
+}
+
+.destination-search-input::placeholder {
+    color: #9a9287;
+}
+
+.destination-search-options {
+    display: grid;
+    gap: 2px;
+    margin-top: 18px;
+    max-height: 306px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.destination-search-options::-webkit-scrollbar {
+    width: 8px;
+}
+
+.destination-search-options::-webkit-scrollbar-track {
+    background: #efe6d9;
+    border-radius: 999px;
+}
+
+.destination-search-options::-webkit-scrollbar-thumb {
+    background: #c9bda9;
+    border-radius: 999px;
+}
+
+.destination-search-option {
+   background: transparent;
+    border: 0;
+    border-radius: 6px;
+    color: #31445a;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.2;
+    padding: 9px 13px;
+    text-align: left;
+    transition: background 0.2s ease, color 0.2s ease;
+    width: 100%;
+
+}
+
+.destination-search-option:hover,
+.destination-search-option:focus-visible,
+.destination-search-option.active {
+    background: #f0dcd7;
+    color: #cf3a2e;
+    outline: 0;
+}
+
+.destination-search-empty {
+    color: #8b8f93;
+    display: block;
+    font-size: 16px;
+    padding: 14px 18px;
+}
+
+.destination-filter-submit {
+   align-items: center;
+    cursor: pointer;
+    display: inline-flex;
+    font-size: 14px;
+    width: 100%;
+    max-width: 138px;
+    margin: 0 auto;
+   
+}
+
+
+.explore-india-card {
+  aspect-ratio: 1 / 1.16;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+
+
+.hotel-filter-bar {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: end;
+    gap: 16px;
+    max-width: 860px;
+    margin: 21px auto 35px;
+    display: grid;
+}
+
+.hotel-filter-bar label {
+    color: #303942;
+    display: grid;
+    font-size: 16px;
+    font-weight: 400;
+    gap: 5px;
+}
+
+.hotel-filter-bar select {
+  appearance: none;
+  background: #FFFFFF
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6'%3E%3Cpath fill='%23666' d='M4.5 6 0 0h9z'/%3E%3C/svg%3E")
+    no-repeat right 9px center;
+border: 0.93px solid #E0E0D8;
+  border-radius: 8px;
+  color: #615b55;
+  font-size: 14px;
+  outline: 0;
+     height: 40px;
+    padding: 10px 11px;
+  width: 100%;
+}
+
+.hotel-filter-bar select:focus {
+  border-color: #2d3e50;
+  box-shadow: 0 0 0 2px rgba(45, 62, 80, 0.12);
+}
+
+.hotel-preferences-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.hotel-preference-card {
+  aspect-ratio: 1.02 / 1;
+  border-radius: 9px;
+  box-shadow: 0 12px 20px rgba(18, 27, 37, 0.09);
+  overflow: hidden;
+  position: relative;
+}
+
+.hotel-preference-card a,
+.hotel-preference-card img,
+.hotel-preference-overlay {
+  inset: 0;
+  position: absolute;
+}
+
+.hotel-preference-card a {
+  color: #ffffff;
+  display: block;
+}
+
+.hotel-preference-card-img{
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+  width: 100%;
+}
+
+.hotel-preference-overlay {
+  background: linear-gradient(180deg, rgba(11, 18, 28, 0.06) 0%, rgba(11, 18, 28, 0.18) 38%, rgba(7, 13, 21, 0.88) 100%);
+  z-index: 1;
+}
+
+.hotel-preference-copy {
+  bottom: 18px;
+  display: grid;
+  gap: 4px;
+  left: 0;
+  padding: 0 14px;
+  position: absolute;
+  right: 0;
+  text-align: center;
+  z-index: 2;
+}
+
+
+.explore-hotel-count {
+    display: flex;
+    align-items: center;
+}
+
+
+.explore-discover-icon{
+    width: 18px;
+    height: 26px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+.hotel-preference-card:hover img {
+  transform: scale(1.07);
+}
+
+.hotel-preferences-pagination {
+  align-items: center;
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 26px;
+}
+
+.hotel-preferences-pagination button {
+display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #d9d9cf;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #1f2a44;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.hotel-preferences-pagination button.active {
+  background: #26384a;
+  border-color: #26384a;
+  color: #ffffff;
+}
+
+.hotel-preferences-pagination button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+@media (max-width: 991px) {
+    .destination-filter-bar {
+        border-radius: 24px;
+        grid-template-columns: 1fr;
+        max-width: 620px;
+        min-height: 0;
+    }
+
+    .destination-filter-control {
+        border-bottom: 1px solid #dfd5c8;
+        border-right: 0;
+        min-height: 86px;
+        padding: 18px 24px;
+    }
+
+}
+
+@media (max-width: 767px) {
+    .discover-card-button {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

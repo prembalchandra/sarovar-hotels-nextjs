@@ -1,0 +1,907 @@
+/* =============================================
+   DINING PAGE STYLES
+   ============================================= */
+
+/* --- Dining Features Strip --- */
+.dining-features-strip {
+    position: relative;
+    z-index: 10;
+    margin-top: -36px;
+    padding: 0 0 10px;
+}
+
+.dining-features-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border-radius: 60px;
+    padding: 18px 40px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.10);
+    gap: 0;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.dining-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 6px 28px;
+    flex: 1;
+    justify-content: center;
+}
+
+.dining-feature-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 50%;
+    border: 1.5px solid #cbd5e1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fafaf8;
+}
+
+.dining-feature-icon img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.dining-feature-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.dining-feature-text h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+.dining-feature-text span {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 400;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+.dining-feature-divider {
+    width: 1px;
+    height: 40px;
+    background: #e2e8f0;
+    flex-shrink: 0;
+}
+
+@media (max-width: 991px) {
+    .dining-features-strip {
+        margin-top: -28px;
+    }
+
+    .dining-features-bar {
+        padding: 16px 24px;
+        border-radius: 20px;
+        flex-wrap: wrap;
+        gap: 8px;
+        max-width: 100%;
+    }
+
+    .dining-feature-item {
+        padding: 8px 16px;
+        flex: 0 0 calc(50% - 10px);
+        justify-content: flex-start;
+    }
+
+    .dining-feature-divider {
+        display: none;
+    }
+
+    .dining-feature-icon {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+    }
+
+    .dining-feature-icon img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .dining-feature-text h4 {
+        font-size: 13px;
+    }
+
+    .dining-feature-text span {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 576px) {
+    .dining-features-strip {
+        margin-top: -22px;
+    }
+
+    .dining-features-bar {
+        padding: 14px 16px;
+        border-radius: 16px;
+        gap: 6px;
+    }
+
+    .dining-feature-item {
+        flex: 0 0 calc(50% - 6px);
+        padding: 6px 10px;
+        gap: 10px;
+    }
+
+    .dining-feature-icon {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+    }
+
+    .dining-feature-icon img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .dining-feature-text h4 {
+        font-size: 12px;
+    }
+
+    .dining-feature-text span {
+        font-size: 10px;
+    }
+}
+
+/* --- Signature Dining Section --- */
+/* --- Signature Dining Section --- */
+.dining-signature-section {
+    padding: 65px 0 60px;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.dining-signature-slider-wrap {
+    position: relative;
+    padding: 0 10px;
+    margin-top: 36px;
+}
+
+.dining-signature-slider {
+    padding: 10px 4px 20px !important;
+    overflow: hidden !important;
+}
+
+.dining-signature-slider .swiper-slide {
+    height: auto;
+    display: flex;
+}
+
+.dining-signature-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    width: 100%;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.dining-signature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.16);
+}
+
+.dining-signature-img {
+    position: absolute;
+    inset: 0;
+}
+
+.dining-signature-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.dining-signature-card:hover .dining-signature-img img {
+    transform: scale(1.08);
+}
+
+.dining-signature-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.25) 55%, rgba(0, 0, 0, 0.05) 100%);
+    transition: background 0.35s ease;
+    z-index: 1;
+}
+
+.dining-signature-card:hover .dining-signature-overlay {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.35) 60%, rgba(0, 0, 0, 0.1) 100%);
+}
+
+.dining-signature-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 24px 26px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.dining-signature-content h3 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    letter-spacing: -0.01em;
+    transition: transform 0.3s ease;
+}
+
+/* Hover Button */
+.dining-signature-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 20px;
+    background: #c84228;
+    color: #ffffff !important;
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    border-radius: 9999px;
+    text-decoration: none;
+    opacity: 0;
+    transform: translateY(14px);
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease, background 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 14px rgba(200, 66, 40, 0.35);
+}
+
+.dining-signature-btn svg {
+    transition: transform 0.2s ease;
+}
+
+.dining-signature-btn:hover {
+    background: #af351e;
+    box-shadow: 0 6px 18px rgba(200, 66, 40, 0.5);
+}
+
+.dining-signature-btn:hover svg {
+    transform: translateX(3px);
+}
+
+.dining-signature-card:hover .dining-signature-btn {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* Nav buttons on left and right sides */
+.dining-signature-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    transition: all 0.25s ease;
+    z-index: 20;
+    padding: 0;
+}
+
+.dining-signature-prev {
+    left: -22px;
+}
+
+.dining-signature-next {
+    right: -22px;
+}
+
+.dining-signature-nav:hover {
+    background: #ffffff;
+    color: #c84228;
+    border-color: #cbd5e1;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transform: translateY(-50%) scale(1.06);
+}
+
+.dining-signature-nav svg {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+@media (max-width: 1200px) {
+    .dining-signature-prev {
+        left: -10px;
+    }
+    .dining-signature-next {
+        right: -10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .dining-signature-section {
+        padding: 45px 0 35px;
+    }
+    .dining-signature-slider-wrap {
+        padding: 0;
+        margin-top: 24px;
+    }
+    .dining-signature-prev {
+        left: -6px;
+    }
+    .dining-signature-next {
+        right: -6px;
+    }
+    .dining-signature-content {
+        padding: 18px 20px;
+    }
+    .dining-signature-content h3 {
+        font-size: 19px;
+    }
+    .dining-signature-btn {
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+        padding: 7px 16px;
+        font-size: 12.5px;
+    }
+}
+
+@media (max-width: 576px) {
+    .dining-signature-nav {
+        display: none;
+    }
+    .dining-signature-card {
+        border-radius: 16px;
+        aspect-ratio: 16 / 11;
+    }
+}
+
+/* --- Restaurant Brands Section --- */
+.dining-brands-section {
+    position: relative;
+    padding: 70px 0 65px;
+    background-color: #faf9f6;
+    overflow: hidden;
+}
+
+.dining-brands-bg-pattern {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.9;
+}
+
+.dining-brands-section .srcn-container {
+    position: relative;
+    z-index: 2;
+}
+
+.dining-brands-head {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 42px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dining-brands-kicker {
+    display: inline-block;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.dining-brands-title {
+    font-size: clamp(28px, 3.4vw, 44px);
+    letter-spacing: -0.01em;
+    color: #1e293b;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0 0 10px;
+}
+
+.dining-brands-subtitle {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4b5b6b;
+    margin: 0;
+    font-weight: 400;
+}
+
+.dining-brands-slider-wrap {
+    position: relative;
+    padding: 0 10px;
+}
+
+.dining-brands-slider {
+    padding: 10px 4px 20px !important;
+    overflow: hidden !important;
+}
+
+.dining-brands-slider .swiper-slide {
+    height: auto;
+    display: flex;
+}
+
+.dining-brand-card {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 44px 28px 36px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    border: 1px solid #edf0f3;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 380px;
+    box-sizing: border-box;
+}
+
+.dining-brand-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.08);
+}
+
+.dining-brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 75px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.dining-brand-logo img {
+    max-height: 55px;
+    max-width: 170px;
+    width: auto;
+    object-fit: contain;
+}
+
+.dining-brand-desc {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #475569;
+    margin: 0 0 28px;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dining-brand-tags {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+}
+
+.dining-brand-tag {
+    display: inline-block;
+    padding: 6px 16px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9999px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #334155;
+    white-space: nowrap;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.dining-brand-tag:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+/* Nav buttons on left and right sides */
+.dining-slider-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #64748b;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    transition: all 0.25s ease;
+    z-index: 20;
+    padding: 0;
+}
+
+.dining-slider-prev {
+    left: -22px;
+}
+
+.dining-slider-next {
+    right: -22px;
+}
+
+.dining-slider-nav:hover {
+    background: #ffffff;
+    color: #1e293b;
+    border-color: #cbd5e1;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+    transform: translateY(-50%) scale(1.06);
+}
+
+.dining-slider-nav svg {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+@media (max-width: 1200px) {
+    .dining-slider-prev {
+        left: -10px;
+    }
+    .dining-slider-next {
+        right: -10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .dining-brands-section {
+        padding: 50px 0 40px;
+    }
+    .dining-brands-head {
+        margin-bottom: 30px;
+    }
+    .dining-brands-slider-wrap {
+        padding: 0;
+    }
+    .dining-slider-prev {
+        left: -6px;
+    }
+    .dining-slider-next {
+        right: -6px;
+    }
+    .dining-brand-card {
+        padding: 34px 20px 28px;
+        min-height: 350px;
+    }
+}
+
+@media (max-width: 576px) {
+    .dining-slider-nav {
+        display: none;
+    }
+    .dining-brand-card {
+        padding: 30px 18px 24px;
+        border-radius: 20px;
+    }
+}
+
+/* --- Dining Promo Banner Section --- */
+.dining-promo-banner {
+    position: relative;
+    width: 100%;
+    padding: 80px 0;
+    background-image: url("../images/dining-banner-buttom.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.dining-promo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.85) 40%, rgba(15, 23, 42, 0.6) 70%, rgba(15, 23, 42, 0.4) 100%);
+    z-index: 1;
+}
+
+.dining-promo-content {
+    position: relative;
+    z-index: 2;
+}
+
+.dining-promo-text {
+    max-width: 600px;
+}
+
+.dining-promo-text h2 {
+    color: #ffffff;
+    font-size: clamp(28px, 3.2vw, 42px);
+    font-weight: 400;
+    line-height: 1.3;
+    margin-bottom: 16px;
+    letter-spacing: -0.01em;
+}
+
+.dining-promo-text p {
+    color: #d1d5db;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.dining-promo-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.dining-promo-actions .common-btn-area {
+    font-size: 12px;
+    padding: 10px 28px;
+    height: 42px;
+}
+
+.dining-promo-actions .common-btn-light {
+    background: #ffffff;
+    color: #1e293b !important;
+    border: 1px solid #ffffff;
+}
+
+.dining-promo-actions .common-btn-light:hover {
+    background: transparent;
+    color: #ffffff !important;
+    border-color: #ffffff;
+}
+
+@media (max-width: 991px) {
+    .dining-promo-banner {
+        padding: 60px 0;
+    }
+
+    .dining-promo-overlay {
+        background: rgba(15, 23, 42, 0.82);
+    }
+}
+
+@media (max-width: 576px) {
+    .dining-promo-banner {
+        padding: 50px 0;
+    }
+
+    .dining-promo-text h2 {
+        font-size: 26px;
+    }
+
+    .dining-promo-actions {
+        flex-direction: column;
+    }
+
+    .dining-promo-actions .common-btn-area {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* --- Dining Experience Section --- */
+.dining-experience-section {
+    padding: 65px 0 75px;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.dining-experience-slider-wrap {
+    position: relative;
+    padding: 0 10px;
+    margin-top: 36px;
+}
+
+.dining-experience-slider {
+    padding: 10px 4px 20px !important;
+    overflow: hidden !important;
+}
+
+.dining-experience-slider .swiper-slide {
+    height: auto;
+    display: flex;
+}
+
+.dining-experience-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #e8e4dd;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.dining-experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.1);
+}
+
+.dining-experience-img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    position: relative;
+}
+
+.dining-experience-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.dining-experience-card:hover .dining-experience-img img {
+    transform: scale(1.06);
+}
+
+.dining-experience-body {
+    padding: 24px 22px 22px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+}
+
+.dining-experience-body h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0 0 10px;
+    line-height: 1.3;
+}
+
+.dining-experience-body p {
+    font-size: 15px;
+    line-height: 1.68;
+    color: #64748b;
+    margin: 0 0 18px;
+    flex-grow: 1;
+}
+
+.dining-exp-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #c84228;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: gap 0.25s ease, color 0.25s ease;
+    margin-top: auto;
+}
+
+.dining-exp-link:hover {
+    gap: 12px;
+    color: #a8321c;
+}
+
+.dining-exp-link svg {
+    transition: transform 0.25s ease;
+}
+
+.dining-exp-link:hover svg {
+    transform: translateX(3px);
+}
+
+/* Nav buttons on left and right sides */
+.dining-experience-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    transition: all 0.25s ease;
+    z-index: 20;
+    padding: 0;
+}
+
+.dining-experience-prev {
+    left: -22px;
+}
+
+.dining-experience-next {
+    right: -22px;
+}
+
+.dining-experience-nav:hover {
+    background: #ffffff;
+    color: #c84228;
+    border-color: #cbd5e1;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transform: translateY(-50%) scale(1.06);
+}
+
+.dining-experience-nav svg {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+@media (max-width: 1200px) {
+    .dining-experience-prev {
+        left: -10px;
+    }
+    .dining-experience-next {
+        right: -10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .dining-experience-section {
+        padding: 45px 0 45px;
+    }
+    .dining-experience-slider-wrap {
+        padding: 0;
+        margin-top: 24px;
+    }
+    .dining-experience-prev {
+        left: -6px;
+    }
+    .dining-experience-next {
+        right: -6px;
+    }
+    .dining-experience-body {
+        padding: 20px 18px 18px;
+    }
+}
+
+@media (max-width: 576px) {
+    .dining-experience-nav {
+        display: none;
+    }
+    .dining-experience-card {
+        border-radius: 16px;
+    }
+}

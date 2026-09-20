@@ -1,0 +1,9 @@
+{"timestamp":"00:00:24.653","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:28.054","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:40.724","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:01:09.408","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:01:12.655","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:03:54.841","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:05:02.306","source":"Server","level":"LOG","message":"○ Compiling /destinations/india ..."}
+{"timestamp":"00:05:16.191","source":"Server","level":"LOG","message":"○ Compiling /_not-found ..."}
+{"timestamp":"00:05:25.792","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}

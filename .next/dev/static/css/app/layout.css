@@ -1,0 +1,2617 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[15].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[15].oneOf[10].use[3]!./app/globals.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************/
+/* Global Modal and Popup Centering Styles */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  top: 0;
+  left: 0;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  animation: modalFade 0.25s ease-out;
+}
+
+@keyframes modalFade {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: auto;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  margin: auto;
+}
+
+/* FAQ Item Active & Open Icon Styling Fix */
+.faq-item {
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.faq-item.active {
+  border-color: #c84228 !important;
+  box-shadow: 0 4px 20px rgba(200, 66, 40, 0.1) !important;
+}
+
+.faq-item.active .faq-icon {
+  transform: none !important;
+  color: #c84228 !important;
+  font-size: 1.5rem !important;
+  font-weight: 500 !important;
+}
+
+.faq-item .faq-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+/* Universal Swiper Pagination Bullets (Red Active Dot + Ring) Across ALL Pages */
+.swiper-pagination,
+.swiper-pagination-bullets,
+.common-slider-pagination {
+  position: relative !important;
+  margin-top: 1.75rem !important;
+  margin-bottom: 0.75rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 15 !important;
+  width: 100% !important;
+  overflow: visible !important;
+}
+
+.swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  background: #cbd5e1 !important;
+  opacity: 1 !important;
+  margin: 0 6px !important;
+  transition: all 0.25s ease !important;
+  border-radius: 50% !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #c84228 !important;
+  transform: scale(1.1) !important;
+  outline: 2px solid #c84228 !important;
+  outline-offset: 3px !important;
+}
+
+/* Clean Single Left & Right Side Navigation Buttons */
+.discover-india-wrapper {
+  position: relative !important;
+  padding: 0 5px;
+}
+
+.discover-slider-prev {
+  position: absolute !important;
+  top: 50% !important;
+  left: -22px !important;
+  transform: translateY(-50%) !important;
+  z-index: 25 !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  border: 1px solid #cbd5e1 !important;
+  background: #ffffff !important;
+  color: #1e293b !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12) !important;
+  transition: all 0.25s ease !important;
+  font-size: 1.1rem !important;
+}
+
+.discover-slider-next {
+  position: absolute !important;
+  top: 50% !important;
+  right: -22px !important;
+  transform: translateY(-50%) !important;
+  z-index: 25 !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  border: 1px solid #cbd5e1 !important;
+  background: #ffffff !important;
+  color: #1e293b !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12) !important;
+  transition: all 0.25s ease !important;
+  font-size: 1.1rem !important;
+}
+
+.discover-slider-prev:hover,
+.discover-slider-next:hover {
+  background: #c84228 !important;
+  color: #ffffff !important;
+  border-color: #c84228 !important;
+  box-shadow: 0 6px 20px rgba(200, 66, 40, 0.35) !important;
+  transform: translateY(-50%) scale(1.08) !important;
+}
+
+/* Partner Page How It Works Section Banner & Card Styling (#0F1C2D) */
+.purpose-section-banner {
+  position: relative !important;
+  background-image: url("/assets/images/parther-wrok-banner-img.png") !important;
+  background-position: center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  width: 100% !important;
+  padding: 60px 0 !important;
+  overflow: hidden !important;
+}
+
+.purpose-section-banner .purpose-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: rgba(5, 19, 35, 0.72) !important;
+  z-index: 1 !important;
+}
+
+.purpose-section-banner .purpose-container {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.purpose-section-banner .purpose-heading {
+  text-align: center !important;
+  margin-bottom: 2.5rem !important;
+}
+
+.purpose-section-banner .purpose-kicker {
+  display: inline-block !important;
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+  color: #cbd5e1 !important;
+  margin-bottom: 8px !important;
+}
+
+.purpose-section-banner .purpose-heading h2 {
+  font-size: 2.3rem !important;
+  font-weight: 400 !important;
+  color: #ffffff !important;
+}
+
+.purpose-counter-wrok-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 20px !important;
+  width: 100% !important;
+}
+
+.purpose-counter-wrok-grid .purpose-card {
+  background: rgba(15, 28, 45, 0.85) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 14px !important;
+  padding: 36px 24px !important;
+  text-align: center !important;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.purpose-counter-wrok-grid .purpose-card:hover {
+  background: rgba(15, 28, 45, 0.95) !important;
+  transform: translateY(-6px) !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4) !important;
+  border-color: rgba(200, 66, 40, 0.5) !important;
+}
+
+.purpose-counter-wrok-grid .purpose-icon {
+  margin-bottom: 1.25rem !important;
+  color: #ffffff !important;
+  font-size: 1.5rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 48px !important;
+  height: 48px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-radius: 50% !important;
+}
+
+.purpose-counter-wrok-grid .purpose-card h3 {
+  font-size: 1.2rem !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  margin-bottom: 0.75rem !important;
+  line-height: 1.3 !important;
+}
+
+.purpose-counter-wrok-grid .purpose-card p {
+  font-size: 0.9rem !important;
+  color: #e2e8f0 !important;
+  line-height: 1.55 !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 991px) {
+  .purpose-counter-wrok-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .purpose-counter-wrok-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* City Hotel Listing Page (/hotels-in-[slug]) Styles Matching Screenshot 2 */
+.hotels-in-city-page {
+  background-color: #f9f9f6;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.destination-hero-section {
+  position: relative;
+  background-image: url("/assets/images/destinations-banner.png");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 0 60px;
+  color: #ffffff;
+}
+
+.destination-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+}
+
+.destination-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.destination-kicker {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #e2e8f0;
+  margin-bottom: 8px;
+}
+
+.destination-hero-title {
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.destination-hero-desc {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #f1f5f9;
+}
+
+.hotels-listing-section {
+  padding-top: 40px;
+}
+
+.hotels-listing-header {
+  margin-bottom: 28px;
+}
+
+.hotels-count-title {
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: #2b3445;
+  margin: 0;
+}
+
+.hotels-listing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.hotel-item-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hotel-item-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hotel-card-image-wrap {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.hotel-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.hotel-item-card:hover .hotel-card-img {
+  transform: scale(1.05);
+}
+
+.hotel-card-info-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.hotel-card-title {
+  font-size: 1.22rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+
+.hotel-card-location {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #475569;
+  font-size: 0.88rem;
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+.location-icon {
+  color: #475569;
+  margin-top: 3px;
+  font-size: 1rem;
+}
+
+.hotel-card-description {
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin-bottom: 20px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hotel-card-amenities-section {
+  border-top: 1px dashed #e2e8f0;
+  padding-top: 16px;
+  margin-bottom: 22px;
+}
+
+.amenities-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.amenities-icons-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.amenity-badge {
+  width: 28px;
+  height: 28px;
+  color: #475569;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.more-amenities-text {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569;
+  margin-left: 4px;
+}
+
+.hotel-card-action-bar {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.view-hotel-btn {
+  background: #c84228 !important;
+  color: #ffffff !important;
+  border-radius: 24px !important;
+  padding: 10px 24px !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+  display: inline-block !important;
+  text-align: center !important;
+  width: auto !important;
+  box-shadow: 0 4px 12px rgba(200, 66, 40, 0.2) !important;
+  transition: all 0.25s ease !important;
+}
+
+.view-hotel-btn:hover {
+  background: #a8321c !important;
+  box-shadow: 0 6px 18px rgba(200, 66, 40, 0.35) !important;
+}
+
+@media (max-width: 991px) {
+  .hotels-listing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .hotels-listing-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   DINING PAGE SLIDERS (Signature Dining, Restaurant Brands, Dining Experience)
+   ========================================================================== */
+
+/* Universal Dining Headings */
+.dining-section-head {
+  text-align: center !important;
+  max-width: 780px !important;
+  margin: 0 auto 38px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+.dining-section-kicker {
+  display: inline-block !important;
+  text-transform: uppercase !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 2.5px !important;
+  color: #64748b !important;
+  margin-bottom: 8px !important;
+}
+
+.dining-section-title {
+  font-size: clamp(26px, 3.2vw, 42px) !important;
+  letter-spacing: -0.01em !important;
+  color: #1e293b !important;
+  font-weight: 500 !important;
+  line-height: 1.22 !important;
+  margin: 0 0 10px !important;
+}
+
+.dining-section-subtitle {
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+  color: #4b5b6b !important;
+  margin: 0 !important;
+  font-weight: 400 !important;
+}
+
+/* Universal Dining Slider Container */
+.dining-slider-container {
+  position: relative !important;
+  padding: 0 28px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.dining-swiper-slider {
+  padding: 12px 6px 24px !important;
+  overflow: hidden !important;
+}
+
+.dining-swiper-slider .swiper-slide {
+  height: auto !important;
+  display: flex !important;
+  box-sizing: border-box !important;
+}
+
+/* Universal Circular Navigation Arrows for Dining Sliders */
+.dining-nav-btn {
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #1e293b !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12) !important;
+  transition: all 0.25s ease !important;
+  z-index: 25 !important;
+  padding: 0 !important;
+}
+
+.dining-nav-prev {
+  left: -20px !important;
+}
+
+.dining-nav-next {
+  right: -20px !important;
+}
+
+.dining-nav-btn:hover {
+  background: #c84228 !important;
+  color: #ffffff !important;
+  border-color: #c84228 !important;
+  box-shadow: 0 6px 20px rgba(200, 66, 40, 0.35) !important;
+  transform: translateY(-50%) scale(1.08) !important;
+}
+
+.dining-nav-btn svg {
+  width: 18px !important;
+  height: 18px !important;
+  display: block !important;
+}
+
+/* 1. Signature Dining Section & Card Hover Reveal Button */
+.dining-signature-section {
+  padding: 65px 0 60px !important;
+  background: #ffffff !important;
+  position: relative !important;
+  overflow: visible !important;
+}
+
+.dining-signature-card {
+  position: relative !important;
+  border-radius: 20px !important;
+  overflow: hidden !important;
+  aspect-ratio: 16 / 10 !important;
+  width: 100% !important;
+  cursor: pointer !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08) !important;
+  transition: transform 0.35s ease, box-shadow 0.35s ease !important;
+}
+
+.dining-signature-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.18) !important;
+}
+
+.dining-signature-img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.dining-signature-img img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1) !important;
+}
+
+.dining-signature-card:hover .dining-signature-img img {
+  transform: scale(1.08) !important;
+}
+
+.dining-signature-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.25) 55%, rgba(0, 0, 0, 0.05) 100%) !important;
+  transition: background 0.35s ease !important;
+  z-index: 1 !important;
+}
+
+.dining-signature-card:hover .dining-signature-overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.38) 60%, rgba(0, 0, 0, 0.1) 100%) !important;
+}
+
+.dining-signature-content {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  padding: 24px 26px !important;
+  z-index: 2 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
+}
+
+.dining-signature-content h3 {
+  color: #ffffff !important;
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  margin: 0 !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4) !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* Signature Card Hover Button */
+.dining-signature-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 10px 22px !important;
+  background: #c84228 !important;
+  color: #ffffff !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.3px !important;
+  border-radius: 9999px !important;
+  text-decoration: none !important;
+  opacity: 0 !important;
+  transform: translateY(14px) !important;
+  pointer-events: none !important;
+  transition: opacity 0.3s ease, transform 0.3s ease, background 0.2s ease, box-shadow 0.2s ease !important;
+  box-shadow: 0 4px 14px rgba(200, 66, 40, 0.4) !important;
+}
+
+.dining-signature-btn svg {
+  transition: transform 0.2s ease !important;
+}
+
+.dining-signature-btn:hover {
+  background: #af351e !important;
+  box-shadow: 0 6px 18px rgba(200, 66, 40, 0.5) !important;
+}
+
+.dining-signature-btn:hover svg {
+  transform: translateX(3px) !important;
+}
+
+.dining-signature-card:hover .dining-signature-btn {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  pointer-events: auto !important;
+}
+
+/* 2. Restaurant Brands Section */
+.dining-brands-section {
+  position: relative !important;
+  padding: 70px 0 65px !important;
+  background-color: #faf9f6 !important;
+  overflow: visible !important;
+}
+
+.dining-brands-bg-pattern {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+  opacity: 0.9 !important;
+}
+
+.dining-brands-section .srcn-container {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.dining-brand-card {
+  background: #ffffff !important;
+  border-radius: 24px !important;
+  padding: 44px 28px 36px !important;
+  text-align: center !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04) !important;
+  border: 1px solid #edf0f3 !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  min-height: 380px !important;
+  box-sizing: border-box !important;
+}
+
+.dining-brand-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.08) !important;
+}
+
+.dining-brand-logo {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 75px !important;
+  width: 100% !important;
+  margin-bottom: 20px !important;
+}
+
+.dining-brand-logo img {
+  max-height: 55px !important;
+  max-width: 170px !important;
+  width: auto !important;
+  object-fit: contain !important;
+}
+
+.dining-brand-desc {
+  font-size: 15px !important;
+  line-height: 1.65 !important;
+  color: #475569 !important;
+  margin: 0 0 28px !important;
+  flex-grow: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.dining-brand-tags {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  width: 100% !important;
+}
+
+.dining-brand-tag {
+  display: inline-block !important;
+  padding: 6px 16px !important;
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 9999px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: #334155 !important;
+  white-space: nowrap !important;
+  transition: background 0.2s ease, border-color 0.2s ease !important;
+}
+
+.dining-brand-tag:hover {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* 3. Dining Experience Section */
+.dining-experience-section {
+  padding: 65px 0 75px !important;
+  background: #ffffff !important;
+  position: relative !important;
+  overflow: visible !important;
+}
+
+.dining-experience-card {
+  background: #ffffff !important;
+  border-radius: 18px !important;
+  overflow: hidden !important;
+  border: 1px solid #e8e4dd !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05) !important;
+  transition: transform 0.35s ease, box-shadow 0.35s ease !important;
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.dining-experience-card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.1) !important;
+}
+
+.dining-experience-img {
+  width: 100% !important;
+  aspect-ratio: 16 / 10 !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+
+.dining-experience-img img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1) !important;
+}
+
+.dining-experience-card:hover .dining-experience-img img {
+  transform: scale(1.06) !important;
+}
+
+.dining-experience-body {
+  padding: 24px 22px 22px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex-grow: 1 !important;
+  justify-content: space-between !important;
+}
+
+.dining-experience-body h3 {
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  color: #1e293b !important;
+  margin: 0 0 10px !important;
+  line-height: 1.3 !important;
+}
+
+.dining-experience-body p {
+  font-size: 15px !important;
+  line-height: 1.68 !important;
+  color: #64748b !important;
+  margin: 0 0 18px !important;
+  flex-grow: 1 !important;
+}
+
+.dining-exp-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #c84228 !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  transition: gap 0.25s ease, color 0.25s ease !important;
+  margin-top: auto !important;
+}
+
+.dining-exp-link:hover {
+  gap: 12px !important;
+  color: #a8321c !important;
+}
+
+.dining-exp-link svg {
+  transition: transform 0.25s ease !important;
+}
+
+.dining-exp-link:hover svg {
+  transform: translateX(3px) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .dining-nav-prev {
+    left: -10px !important;
+  }
+
+  .dining-nav-next {
+    right: -10px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .dining-slider-container {
+    padding: 0 !important;
+  }
+
+  .dining-nav-prev {
+    left: -6px !important;
+  }
+
+  .dining-nav-next {
+    right: -6px !important;
+  }
+
+  .dining-signature-content {
+    padding: 18px 20px !important;
+  }
+
+  .dining-signature-content h3 {
+    font-size: 19px !important;
+  }
+
+  .dining-signature-btn {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+    pointer-events: auto !important;
+    padding: 8px 18px !important;
+    font-size: 12.5px !important;
+  }
+
+  .dining-brand-card {
+    padding: 34px 20px 28px !important;
+    min-height: 350px !important;
+  }
+
+  .dining-experience-body {
+    padding: 20px 18px 18px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .dining-nav-btn {
+    display: none !important;
+  }
+
+  .dining-signature-card {
+    border-radius: 16px !important;
+    aspect-ratio: 16 / 11 !important;
+  }
+
+  .dining-brand-card {
+    padding: 30px 18px 24px !important;
+    border-radius: 20px !important;
+  }
+
+  .dining-experience-card {
+    border-radius: 16px !important;
+  }
+}
+
+
+.media-resource-icons img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.inst-sector-card-title ,
+.inst-sector-card-desc{
+  text-align: start !important;
+}
+
+/* =========================================
+   REWARD HOW WORKS
+========================================= */
+
+.reward-how-works-section {
+  position: relative;
+  padding: 60px 0 70px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+/* Background curved lines */
+.reward-how-works-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.45;
+
+  background-image:
+    repeating-radial-gradient(ellipse at 50% 100%,
+      transparent 0,
+      transparent 18px,
+      rgba(48, 67, 89, 0.08) 19px,
+      transparent 20px);
+}
+
+.reward-how-works-section .srcn-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.reward-how-works-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+
+
+/* =========================================
+   CARDS GRID
+========================================= */
+
+.reward-how-works-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.reward-how-works-card {
+  min-height: 240px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  padding: 44px 28px 36px;
+
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+
+  box-shadow:
+    0 8px 24px rgba(40, 55, 70, 0.06),
+    0 1px 4px rgba(40, 55, 70, 0.03);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.reward-how-works-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 14px 32px rgba(40, 55, 70, 0.11),
+    0 2px 6px rgba(40, 55, 70, 0.05);
+}
+
+
+@media (max-width: 768px) {
+
+  .reward-how-works-section {
+    padding: 35px 0;
+  }
+
+
+
+  .reward-how-works-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .reward-how-works-card {
+    min-height: 150px;
+    padding: 20px 12px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+  .reward-how-works-section {
+    padding: 35px 0;
+  }
+
+  .reward-how-works-section .srcn-container {
+    padding: 0 15px;
+  }
+
+  .reward-how-works-heading {
+    margin-bottom: 20px;
+  }
+
+
+
+  .reward-how-works-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .reward-how-works-card {
+    min-height: auto;
+    padding: 24px 20px;
+  }
+
+}
+
+
+.rewards-tiers-section {
+  width: 100%;
+  padding: 60px 0;
+  background: #FAFAF5;
+}
+
+.rewards-tiers-heading {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+
+
+.rewards-tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding-top: 22px;
+}
+
+.rewards-tier-card {
+  text-align: center;
+  background: #FFFFFF;
+  box-shadow: 6px 6px 54px 0px #00000014;
+  border-radius: 24px;
+  min-height: 278px;
+  padding: 34px 36px 32px;
+  border: 1px solid #F0E9DE;
+}
+
+/* Icon */
+.rewards-tier-icon-wrap {
+
+  margin: 0 auto 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+
+/* Features */
+.rewards-tier-features {
+  text-align: left;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 9px 0;
+}
+
+.rewards-tier-feature-item {
+  letter-spacing: -.2px;
+  align-items: baseline;
+  gap: 7px;
+  margin-bottom: 7px;
+  font-family: Noto Sans, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  display: flex;
+  color: #0B1118;
+}
+
+.rewards-tier-check {
+  flex: none;
+  margin-top: -2px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Different tier colors */
+.theme-classic .rewards-tier-check {
+  color: #f15a24;
+}
+
+.theme-gold .rewards-tier-check {
+  color: #5cbfc0;
+}
+
+.theme-platinum .rewards-tier-check {
+  color: #ef4d78;
+}
+
+
+/* Tablet */
+@media (max-width: 991px) {
+  .rewards-tiers-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .rewards-tier-card {
+    padding: 18px 22px 22px;
+  }
+
+
+
+  .rewards-tier-feature-item {
+    font-size: 8px;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+  .rewards-tiers-section {
+    padding-bottom: 45px;
+  }
+
+
+
+  .rewards-tiers-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    gap: 15px;
+  }
+
+  .rewards-tier-card {
+    min-height: auto;
+    padding: 24px 30px 25px;
+  }
+
+
+
+  .rewards-tier-feature-item {
+    font-size: 10px;
+    margin-bottom: 8px;
+  }
+}
+
+/* =========================================
+   REWARDS COMPARISON TABLE
+========================================= */
+
+.rewards-comparison-section {
+  width: 100%;
+  padding: 50px 0 70px;
+  background: #ffffff;
+}
+
+.rewards-comparison-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+
+
+
+/* =========================================
+   TABLE WRAPPER
+========================================= */
+
+.rewards-comparison-table-wrap {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  overflow: hidden;
+
+  border: 1px solid #e6e6e6;
+  border-radius: 5px;
+
+  background: #ffffff;
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+.rewards-comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+
+  table-layout: fixed;
+
+  font-family: "Noto Sans", sans-serif;
+}
+
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.rewards-comparison-table thead th {
+  color: #fff;
+  vertical-align: middle;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  border-right: 2px solid #fff;
+  padding: 16px 12px;
+  font-family: Noto Sans, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 100%;
+}
+
+.rewards-comparison-table thead th:last-child {
+  border-right: 0;
+}
+
+
+/* Benefits Header */
+
+.rewards-comparison-table thead .th-benefit {
+
+
+  background: #10243b;
+
+  text-align: left;
+}
+
+
+/* Classic */
+
+.rewards-comparison-table thead .th-classic {
+  width: 21%;
+
+  background: #c49558;
+}
+
+
+/* Gold */
+
+.rewards-comparison-table thead .th-gold {
+  width: 21%;
+
+  background: #c49558;
+}
+
+
+/* Platinum */
+
+.rewards-comparison-table thead .th-platinum {
+  width: 21%;
+
+  background: #c49558;
+}
+
+
+/* =========================================
+   TABLE BODY
+========================================= */
+
+.rewards-comparison-table tbody tr {
+  height: 22px;
+}
+
+.rewards-comparison-table tbody tr:nth-child(odd) {
+  background: #f1f1f1;
+}
+
+.rewards-comparison-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+
+/* =========================================
+   TABLE CELLS
+========================================= */
+
+.rewards-comparison-table tbody td {
+  color: #303030;
+  letter-spacing: -.2px;
+  vertical-align: middle;
+  border-bottom: 1px solid #fff;
+  border-right: 1px solid #fff;
+  height: 22px;
+  padding: 11px 12px;
+  font-family: Noto Sans, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 29px;
+}
+
+.rewards-comparison-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.rewards-comparison-table tbody td:last-child {
+  border-right: 0;
+}
+
+
+/* Benefit text */
+
+.rewards-comparison-table .td-benefit {
+
+
+  color: #333333;
+
+
+
+  text-align: left;
+}
+
+
+/* Value cells */
+
+.rewards-comparison-table .td-val {
+  width: 21%;
+
+  text-align: center;
+
+  color: #3e4650;
+
+  font-size: 8px;
+  font-weight: 400;
+}
+
+
+/* =========================================
+   CHECK ICON
+========================================= */
+
+.comp-check {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 18px;
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+
+
+/* Classic check */
+
+.comp-check-classic {
+  color: #f15a24;
+}
+
+
+/* Gold check */
+
+.comp-check-gold {
+  color: #58bdbd;
+}
+
+
+/* Platinum check */
+
+.comp-check-platinum {
+  color: #ec4b79;
+}
+
+.comp-dash {
+  display: inline-block;
+
+  color: #303030;
+
+  font-size: 8px;
+  font-weight: 400;
+
+  line-height: 1;
+}
+
+
+/* =========================================
+   BADGES / TEXT VALUES
+========================================= */
+
+.comp-badge {
+  display: inline-block;
+
+  font-size: 16px;
+  font-weight: 400;
+
+  line-height: 1.2;
+}
+
+.comp-badge-classic {
+  color: #333333;
+}
+
+.comp-badge-gold {
+  color: #333333;
+}
+
+.comp-badge-platinum {
+  color: #333333;
+}
+
+
+/* =========================================
+   HOVER
+========================================= */
+
+.rewards-comparison-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.rewards-comparison-table tbody tr:hover {
+  background: #eeeeee;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+  .rewards-comparison-section {
+    padding: 45px 0 60px;
+  }
+
+
+
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .rewards-comparison-section {
+    padding: 35px 0 50px;
+  }
+
+  .rewards-comparison-heading {
+    margin-bottom: 20px;
+    padding: 0 15px;
+  }
+
+
+
+  .rewards-comparison-table-wrap {
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    border-radius: 5px;
+
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .rewards-comparison-table {
+    min-width: 650px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .rewards-comparison-table {
+    min-width: 620px;
+  }
+
+}
+
+/* =========================================
+   REWARDS EARN: MORE WAYS TO EARN (SLIDER)
+========================================= */
+.rewards-earn-ways-section {
+  width: 100%;
+  padding: 70px 0 80px;
+  background: #faf8f5;
+  position: relative;
+  overflow: hidden;
+}
+
+.rewards-earn-head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 38px;
+  padding: 0 15px;
+}
+
+.rewards-earn-kicker {
+  display: inline-block;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #7a8694;
+  margin-bottom: 10px;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.rewards-earn-title {
+  font-size: clamp(28px, 3.4vw, 42px);
+  color: #1c2b39;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 12px;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.rewards-earn-subtitle {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #536271;
+  margin: 0 auto;
+  font-weight: 400;
+}
+
+.rewards-earn-slider-wrap {
+  position: relative;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 54px;
+}
+
+.rewards-earn-slider {
+  padding: 10px 4px 15px !important;
+  overflow: hidden !important;
+}
+
+.rewards-earn-slider .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+.rewards-way-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0e9df;
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rewards-way-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.1);
+}
+
+.rewards-way-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 225px;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+  background: #e2e8f0;
+}
+
+.rewards-way-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.rewards-way-card:hover .rewards-way-img {
+  transform: scale(1.05);
+}
+
+.rewards-way-icon-badge {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #dfc79b;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -32px auto 14px;
+  position: relative;
+  z-index: 3;
+  transition: transform 0.3s ease;
+}
+
+.rewards-way-card:hover .rewards-way-icon-badge {
+  transform: scale(1.08);
+}
+
+.rewards-way-badge-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  display: block;
+}
+
+.rewards-way-body {
+  padding: 0 26px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.rewards-way-name {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1c2b39;
+  margin: 0 0 10px;
+  line-height: 1.3;
+}
+
+.rewards-way-desc {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #556475;
+  margin: 0 0 24px;
+  flex-grow: 1;
+}
+
+.rewards-way-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #b23328;
+  color: #ffffff !important;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  padding: 10px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.rewards-way-btn:hover {
+  background: #912219;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(178, 51, 40, 0.32);
+}
+
+/* Slider Prev/Next Navigation Buttons */
+.rewards-earn-nav-btn {
+  position: absolute;
+  top: calc(50% - 20px);
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+  z-index: 10;
+  outline: none;
+}
+
+.rewards-earn-nav-btn:hover {
+  background: #b23328;
+  color: #ffffff;
+  border-color: #b23328;
+  box-shadow: 0 6px 18px rgba(178, 51, 40, 0.25);
+}
+
+.rewards-earn-nav-prev {
+  left: 0;
+}
+
+.rewards-earn-nav-next {
+  right: 0;
+}
+
+@media (max-width: 768px) {
+  .rewards-earn-slider-wrap {
+    padding: 0 10px;
+  }
+
+  .rewards-earn-nav-btn {
+    display: none;
+  }
+
+  .rewards-earn-ways-section {
+    padding: 50px 0 60px;
+  }
+}
+
+/* =========================================
+   REWARDS EARN: EVERY MOMENT COUNTS
+========================================= */
+.rewards-moments-section {
+  width: 100%;
+  padding: 70px 0 85px;
+  background: #fbf9f6;
+  position: relative;
+  overflow: hidden;
+}
+
+.rewards-moments-bg-pattern {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.85;
+}
+
+.rewards-moments-section .srcn-container {
+  position: relative;
+  z-index: 2;
+}
+
+.rewards-moments-head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 40px;
+  padding: 0 15px;
+}
+
+.rewards-moments-kicker {
+  display: inline-block;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #7a8694;
+  margin-bottom: 10px;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.rewards-moments-title {
+  font-size: clamp(28px, 3.4vw, 42px);
+  color: #1c2b39;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.rewards-moments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.rewards-moment-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 520px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease;
+  background: #111827;
+  cursor: pointer;
+}
+
+.rewards-moment-card:hover,
+.rewards-moment-card.is-hovered {
+  transform: translateY(-8px);
+}
+
+.rewards-moment-img-box {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.rewards-moment-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.rewards-moment-card:hover .rewards-moment-img,
+.rewards-moment-card.is-hovered .rewards-moment-img {
+  transform: scale(1.08);
+}
+
+.rewards-moment-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(to top,
+      rgba(10, 17, 26, 0.88) 0%,
+      rgba(10, 17, 26, 0.5) 35%,
+      rgba(10, 17, 26, 0.1) 65%,
+      transparent 100%);
+  pointer-events: none;
+  transition: background 0.4s ease;
+}
+
+.rewards-moment-card:hover .rewards-moment-overlay,
+.rewards-moment-card.is-hovered .rewards-moment-overlay {
+  background: linear-gradient(to top,
+      rgba(10, 17, 26, 0.95) 0%,
+      rgba(10, 17, 26, 0.65) 45%,
+      rgba(10, 17, 26, 0.2) 75%,
+      transparent 100%);
+}
+
+.rewards-moment-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  padding: 24px 20px 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(28px);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.rewards-moment-card:hover .rewards-moment-content,
+.rewards-moment-card.is-hovered .rewards-moment-content {
+  transform: translateY(0);
+}
+
+.rewards-moment-category {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 6px;
+  font-family: 'Noto Sans', sans-serif;
+  transition: color 0.3s ease;
+}
+
+.rewards-moment-card:hover .rewards-moment-category,
+.rewards-moment-card.is-hovered .rewards-moment-category {
+  color: #f7d199;
+}
+
+.rewards-moment-title-text {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  font-family: 'Noto Sans', sans-serif;
+  margin: 0;
+  line-height: 1.2;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.rewards-moment-btn-wrap {
+  overflow: hidden;
+  padding-top: 2px;
+}
+
+.rewards-moment-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #b23328;
+  color: #ffffff !important;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  padding: 14px 24px;
+  border-radius: 50px;
+  margin-top: 14px;
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+  pointer-events: none;
+}
+
+.rewards-moment-card:hover .rewards-moment-btn,
+.rewards-moment-card.is-hovered .rewards-moment-btn {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.rewards-moment-btn-arrow {
+  transition: transform 0.25s ease;
+}
+
+.rewards-moment-card:hover .rewards-moment-btn:hover {
+  background: #912219;
+  transform: translateY(-2px);
+}
+
+.rewards-moment-card:hover .rewards-moment-btn:hover .rewards-moment-btn-arrow {
+  transform: translateX(3px);
+}
+
+/* Fallback label class */
+.rewards-moment-label {
+  display: none;
+}
+
+@media (max-width: 991px) {
+  .rewards-moments-grid {
+    gap: 16px;
+  }
+
+  .rewards-moment-card {
+    height: 440px;
+  }
+
+  .rewards-moment-title-text {
+    font-size: 24px;
+  }
+
+  .rewards-moment-content {
+    transform: translateY(0);
+    padding: 20px 16px 26px;
+  }
+
+  .rewards-moment-btn {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+    margin-top: 12px;
+    padding: 8px 20px;
+    font-size: 11.5px;
+  }
+}
+
+@media (max-width: 767px) {
+  .rewards-moments-section {
+    padding: 50px 0 60px;
+  }
+
+  .rewards-moments-grid {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    gap: 20px;
+  }
+
+  .rewards-moment-card {
+    height: 400px;
+  }
+}
+
+/* =========================================
+   REWARDS REDEEM: WAYS TO REDEEM OPTIONS
+========================================= */
+.redeem-options-section {
+  width: 100%;
+  padding: 50px 0 40px;
+  background: #ffffff;
+  position: relative;
+}
+
+.rewards-redeem-sarovaHote {
+  background-color: #FAFAF5 !important;
+}
+
+.redeem-options-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+}
+
+.redeem-option-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  flex-direction: column;
+  height: 100%;
+  transition: transform .35s cubic-bezier(.16, 1, .3, 1), box-shadow .35s cubic-bezier(.16, 1, .3, 1);
+  display: flex;
+  overflow: hidden;
+  border: 1px solid #F0E9DE;
+  box-shadow: 6px 6px 54px 0px #00000014;
+}
+
+.redeem-option-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12), 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Row 1: 3 equal cards (2 of 6 columns each) */
+.redeem-option-card.card-top {
+  grid-column: span 2;
+}
+
+/* Row 2: 2 equal cards (3 of 6 columns each -> 50% / 50% same size) */
+.redeem-option-card.card-bottom {
+  grid-column: span 3;
+}
+
+.redeem-option-media {
+  width: 100%;
+  height: 270px;
+  overflow: hidden;
+  background: #f0f0f0;
+  position: relative;
+}
+
+.redeem-option-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.redeem-option-card:hover .redeem-option-img {
+  transform: scale(1.04);
+}
+
+.redeem-option-body {
+  padding: 20px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  background: #ffffff;
+}
+
+.redeem-option-title {
+  text-align: start !important;
+}
+
+.redeem-option-desc {
+  text-align: start !important;
+}
+
+@media (max-width: 991px) {
+  .redeem-options-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .redeem-option-card.card-top {
+    grid-column: span 1;
+  }
+
+  .redeem-option-card.card-bottom {
+    grid-column: span 1;
+  }
+
+  .redeem-option-media {
+    height: 185px;
+  }
+}
+
+@media (max-width: 640px) {
+  .redeem-options-section {
+    padding: 35px 0 50px;
+  }
+
+  .redeem-options-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    max-width: 440px;
+  }
+
+  .redeem-option-card.card-top,
+  .redeem-option-card.card-bottom {
+    grid-column: span 1;
+  }
+
+  .redeem-option-media {
+    height: 195px;
+  }
+
+  .redeem-option-body {
+    padding: 16px 18px 20px;
+  }
+}
+
+/* =========================================
+   INSTITUTIONAL HOSPITALITY: SECTORS SLIDER
+========================================= */
+.inst-sectors-section {
+  width: 100%;
+  padding: 60px 0px;
+  background: #ffffff;
+  position: relative;
+}
+
+.inst-sectors-head {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 40px;
+  padding: 0 15px;
+}
+
+.inst-sectors-kicker {
+  display: inline-block;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #7a8694;
+  margin-bottom: 10px;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.inst-sectors-title {
+  font-size: clamp(28px, 3.4vw, 42px);
+  color: #1c2b39;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.inst-sectors-slider-wrap {
+  position: relative;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 45px;
+}
+
+.inst-sectors-swiper {
+  padding: 10px 4px 45px !important;
+}
+
+.inst-sector-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07), 0 2px 6px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.inst-sector-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+}
+
+.inst-sector-media {
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.inst-sector-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.inst-sector-card:hover .inst-sector-img {
+  transform: scale(1.05);
+}
+
+.inst-sector-body {
+  padding: 20px 22px 26px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  background: #ffffff;
+}
+
+/* Slider Nav Arrows */
+.inst-slider-btn {
+  position: absolute;
+  top: calc(50% - 35px);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1c2b39;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.25s ease;
+}
+
+.inst-slider-btn:hover {
+  background: #b23328;
+  color: #ffffff;
+  border-color: #b23328;
+  box-shadow: 0 6px 16px rgba(178, 51, 40, 0.3);
+}
+
+.inst-slider-prev {
+  left: 0;
+}
+
+.inst-slider-next {
+  right: 0;
+}
+
+/* Swiper Pagination Bullets */
+.inst-sectors-swiper .swiper-pagination-bullet {
+  background: #cbd5e1;
+  opacity: 1;
+  width: 8px;
+  height: 8px;
+  transition: all 0.3s ease;
+}
+
+.inst-sectors-swiper .swiper-pagination-bullet-active {
+  background: #b23328;
+  width: 24px;
+  border-radius: 10px;
+}
+
+/* =========================================
+   INSTITUTIONAL HOSPITALITY: WHY & INDUSTRIES
+========================================= */
+.inst-dual-section {
+  width: 100%;
+  padding: 50px 0 px;
+  background: #fbf9f6;
+  position: relative;
+}
+
+.inst-dual-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* Left Card: Why Choose Us */
+.inst-why-card {
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 57px 38px 43px 66px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.inst-why-content {
+  position: relative;
+  z-index: 2;
+
+}
+
+.inst-why-kicker {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 20%;
+  vertical-align: middle;
+  text-transform: uppercase;
+  display: inline-block;
+  color: #fff;
+  margin-bottom: 15px;
+
+}
+
+.inst-why-title {
+  color: #ffffff;
+  font-size: clamp(24px, 3vw, 56px);
+  font-weight: 400;
+  line-height: 120%;
+  letter-spacing: 0;
+  margin: 0 0 28px;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.inst-why-list {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.inst-why-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.inst-why-bullet {
+  color: #e5b869;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.inst-why-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.inst-why-item-title {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 10%;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.inst-why-item-desc {
+  color: rgba(255, 255, 255, 0.72);
+font-family: "Noto Sans", sans-serif;
+font-weight: 500;
+font-size: 14px;
+line-height: 170%;
+
+}
+
+.inst-why-bg-img {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+
+  /* mask-image: linear-gradient(to right, transparent 0%, black 40%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 40%); */
+}
+
+.inst-why-bg-img::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: #0f1d32bf;
+}
+
+.inst-why-bg-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: bottom center;
+}
+
+/* Right Card: Supporting Diverse Organisations */
+.inst-industries-card {
+  position: relative;
+  background: #ffffff;
+
+  padding: 42px 38px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+}
+
+.inst-ind-left {
+  position: relative;
+  z-index: 2;
+  flex: 1 1;
+}
+
+.inst-ind-kicker {
+  color: #7a8694;
+}
+
+.inst-ind-title {
+  color: #1c2b39;
+}
+
+.inst-ind-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.inst-ind-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.inst-ind-icon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #556271;
+  flex-shrink: 0;
+}
+
+.inst-ind-name {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #2b3b4c;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.inst-ind-person-wrap {
+     pointer-events: none;
+    z-index: 1;
+    justify-content: center;
+    align-items: flex-end;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.inst-ind-person-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: bottom right;
+}
+
+@media (max-width: 991px) {
+  .inst-dual-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .inst-sectors-slider-wrap {
+    padding: 0 20px;
+  }
+
+  .inst-slider-btn {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .inst-sectors-section {
+    padding: 40px 0px;
+  }
+
+  .inst-dual-section {
+    padding: 45px 0 60px;
+  }
+
+  .inst-industries-card {
+    padding: 30px 22px;
+  }
+
+  .inst-why-bg-img,
+  .inst-ind-person-wrap {
+    opacity: 0.35;
+  }
+}
